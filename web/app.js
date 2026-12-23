@@ -691,7 +691,8 @@
     $('#sheetProg').style.width = '100%';
     $('#sheetCount').textContent = '完成';
     var n = s.q.length, right = s.right, pct = Math.round(right / n * 100);
-    var title = type === 'choice' ? '同义四选一' : (type === 'spell' ? '拼写挑战' : '替换对四选一');
+    var titles = { choice: '同义四选一', spell: '拼写挑战', pchoice: '替换对四选一', fill: '例句填空' };
+    var title = titles[type] || '练习';
     var extra = '';
     if (s.wrongIds && s.wrongIds.length) {
       extra = '<div class="muted small" style="margin-top:10px;line-height:1.8;text-align:left">答错的词已进错题本：' +
@@ -703,7 +704,7 @@
       extra +
       '<div class="row" style="gap:10px;margin-top:16px"><button class="btn ghost grow" id="sumAgain">再来一组</button><button class="btn grow" id="sumBack">返回</button></div></div>';
     $('#sumAgain').addEventListener('click', function () {
-      if (type === 'choice') startChoiceQuiz(); else if (type === 'spell') startSpellQuiz(); else startPChoiceQuiz();
+      if (type === 'choice') startChoiceQuiz(); else if (type === 'spell') startSpellQuiz(); else if (type === 'fill') startFillQuiz(); else startPChoiceQuiz();
     });
     $('#sumBack').addEventListener('click', closeSheet);
   }
@@ -870,12 +871,158 @@
     $('#nextQ').addEventListener('click', function () { s.i++; renderPChoice(); });
   }
 
+  // =====================================================================
+  //  练习：例句填空
+  // =====================================================================
+  function escRe(s) { return String(s == null ? '' : s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  function levDist(a, b, max) {
+    if (a === b) return 0;
+    var la = a.length, lb = b.length;
+    if (Math.abs(la - lb) > max) return max + 1;
+    var prev = [], cur = [];
+    for (var j = 0; j <= lb; j++) prev[j] = j;
+    for (var i = 1; i <= la; i++) {
+      cur[0] = i; var mr = cur[0];
+      for (var j = 1; j <= lb; j++) {
+        var c = a[i - 1] === b[j - 1] ? 0 : 1;
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + c);
+        if (cur[j] < mr) mr = cur[j];
+      }
+      if (mr > max) return max + 1;
+      var t = prev; prev = cur; cur = t;
+    }
+    return prev[lb];
+  }
+  function commonPrefix(a, b) { var n = 0, m = Math.min(a.length, b.length); while (n < m && a[n] === b[n]) n++; return n; }
+  function commonSuffix(a, b) { var n = 0, la = a.length, lb = b.length; while (n < la && n < lb && a[la - 1 - n] === b[lb - 1 - n]) n++; return n; }
+  function wholeWordRe(w) { return new RegExp('(^|[^A-Za-z])' + escRe(w) + '(?=[^A-Za-z]|$)', 'i'); }
+  function hasWholeWord(sen, w) { return wholeWordRe(w).test(sen); }
+  function countWhole(sen, w) {
+    var m = sen.match(new RegExp('(^|[^A-Za-z])' + escRe(w) + '(?=[^A-Za-z]|$)', 'gi'));
+    return m ? m.length : 0;
+  }
+  function blankWord(sen, w) {
+    var re = wholeWordRe(w);
+    return re.test(sen) ? sen.replace(re, '$1@@BLANK@@') : null;
+  }
+  var FILL_POOL = null;
+  function fillWordList() {
+    if (!FILL_POOL) {
+      FILL_POOL = [];
+      WORDS.forEach(function (w) { if (/^[a-z]+$/i.test(w.w)) FILL_POOL.push(w); });
+    }
+    return FILL_POOL;
+  }
+  function fillPool() {
+    return scopedWords().filter(function (w) {
+      if (!/^[a-z]+$/i.test(w.w)) return false;
+      if (!w.ex || !w.ex.length) return false;
+      return w.ex.some(function (x) { return hasWholeWord(x[0], w.w); });
+    });
+  }
+  function bestFillExample(w) {
+    var exs = (w.ex || []).filter(function (x) { return hasWholeWord(x[0], w.w); });
+    if (!exs.length) return null;
+    var once = exs.filter(function (x) { return countWhole(x[0], w.w) === 1; });
+    var pool = once.length ? once : exs;
+    pool.sort(function (a, b) { return a[0].length - b[0].length; });
+    return pool[0];
+  }
+  function pickDistractors(target, synSet, used) {
+    var list = fillWordList();
+    var cands = [];
+    for (var i = 0; i < list.length; i++) {
+      var ow = list[i].w.toLowerCase();
+      if (ow === target || used[ow] || synSet[ow]) continue;
+      var ld = Math.abs(ow.length - target.length);
+      if (ld > 2) continue;
+      var d = levDist(target, ow, 4);
+      if (d < 1 || d > 4) continue;
+      var pf = commonPrefix(target, ow), sf = commonSuffix(target, ow);
+      // 迷惑性：编辑距离近，或共享较长前缀/后缀（如 principal/principle、stationary/stationery）
+      if (d > 3 && pf < 3 && sf < 3) continue;
+      cands.push({ w: list[i].w, score: d * 1000 + ld * 120 - pf * 6 - sf * 6 });
+    }
+    cands.sort(function (a, b) { return a.score - b.score; });
+    var top = shuffle(cands.slice(0, 10));
+    var out = [], seen = {}; seen[target] = 1;
+    for (var j = 0; j < top.length && out.length < 3; j++) {
+      var ol = top[j].w.toLowerCase();
+      if (seen[ol]) continue;
+      seen[ol] = 1; used[ol] = 1; out.push(top[j].w);
+    }
+    if (out.length < 3) {
+      var rest = shuffle(list.slice());
+      for (var k = 0; k < rest.length && out.length < 3; k++) {
+        var ol2 = rest[k].w.toLowerCase();
+        if (ol2 === target || seen[ol2] || synSet[ol2]) continue;
+        seen[ol2] = 1; used[ol2] = 1; out.push(rest[k].w);
+      }
+    }
+    return out;
+  }
+  function startFillQuiz() {
+    var pool = fillPool();
+    var learned = pool.filter(function (w) { var it = DB.items[w.id]; return it && it.reps > 0; });
+    var src = learned.length >= 10 ? learned : pool;
+    var qs = shuffle(src.slice()).slice(0, 10).map(function (w) {
+      var ex = bestFillExample(w);
+      if (!ex) return null;
+      var target = w.w.toLowerCase();
+      var synSet = {};
+      (w.s || []).forEach(function (x) { synSet[x.toLowerCase()] = 1; });
+      var used = {}; used[target] = 1;
+      var opts = [w.w].concat(pickDistractors(target, synSet, used));
+      return { w: w, blanked: blankWord(ex[0], w.w) || ex[0], en: ex[0], zh: ex[1] || '', correct: w.w, opts: shuffle(opts) };
+    }).filter(Boolean);
+    SESS = { type: 'fill', q: qs, i: 0, right: 0, wrongIds: [] };
+    openSheet('例句填空');
+    renderFillQuiz();
+  }
+  function renderFillQuiz() {
+    var s = SESS;
+    if (s.i >= s.q.length) return finishQuiz('fill');
+    var q = s.q[s.i], w = q.w;
+    setProg(s.i, s.q.length);
+    var senHtml = esc(q.blanked).replace(/@@BLANK@@/g, '<span class="fill-blank"></span>');
+    $('#sheetBody').innerHTML = '<div class="quiz-top"><span>选出能填入空格的单词</span></div>' +
+      '<div class="q-card">' +
+      '<div class="q-fill-sen">' + senHtml + '</div>' +
+      '<div class="q-fill-zh">' + esc(q.zh) + '</div>' +
+      '<div style="margin-top:10px"><button class="spk" id="qSpk">▶ 听整句</button></div>' +
+      '<div class="opts" id="opts">' + q.opts.map(function (o, k) { return '<button class="opt" data-k="' + k + '">' + String.fromCharCode(65 + k) + '. ' + esc(o) + '</button>'; }).join('') + '</div>' +
+      '<div class="feedback" id="fb"></div></div>';
+    $('#qSpk').addEventListener('click', function () { speak(q.en); });
+    $$('#opts .opt').forEach(function (b) {
+      b.addEventListener('click', function () { answerFill(+b.getAttribute('data-k')); });
+    });
+  }
+  function answerFill(k) {
+    var s = SESS, q = s.q[s.i], w = q.w;
+    var chosen = q.opts[k];
+    var ok = chosen.toLowerCase() === q.correct.toLowerCase();
+    var h = hist(); h.qt++;
+    if (ok) { h.qc++; s.right++; } else { s.wrongIds.push(w.id); addWrong(w.id); }
+    save();
+    $$('#opts .opt').forEach(function (b, idx) {
+      b.disabled = true;
+      if (q.opts[idx].toLowerCase() === q.correct.toLowerCase()) b.classList.add('right');
+      else if (idx === k) b.classList.add('wrong');
+    });
+    var fb = $('#fb');
+    fb.className = 'feedback on ' + (ok ? 'right' : 'wrong');
+    fb.innerHTML = (ok ? '✓ 正确。' : '✗ 正确答案是 <b>' + esc(q.correct) + '</b>。<br>') + esc(q.en) + '<br><span class="muted">' + esc(q.zh) + '</span>';
+    fb.insertAdjacentHTML('beforeend', '<div style="margin-top:10px;text-align:right"><button class="btn sm" id="nextQ">下一题 ›</button></div>');
+    $('#nextQ').addEventListener('click', function () { s.i++; renderFillQuiz(); });
+  }
+
   // ---------- 练习页 ----------
   function startMode(mode) {
     if (mode === 'choice') startChoiceQuiz();
     else if (mode === 'match') startMatchQuiz();
     else if (mode === 'spell') startSpellQuiz();
     else if (mode === 'pchoice') startPChoiceQuiz();
+    else if (mode === 'fill') startFillQuiz();
   }
   document.addEventListener('click', function (e) {
     var m = e.target.closest('.mode');
