@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
 <meta name="theme-color" content="#6a48d1">
+<script>document.documentElement.setAttribute('data-ietes-site', '1');</script>
 <title>雅思阅读同义词 · 538考点词与剑雅替换对</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236a48d1'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23fff'%3E538%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
@@ -16,7 +17,6 @@
       <div class="brand-mark">538</div>
       <div>
         <div class="brand-title">雅思阅读同义词</div>
-        <div class="brand-sub">考点词真经 · 第1–5章 · 剑雅替换对</div>
       </div>
     </div>
     <div class="chip-daily" id="streakChip">连续 0 天</div>
@@ -34,7 +34,8 @@
       <div class="stats">
         <div class="stat"><b id="stDueW">0</b><span>单词待复习</span></div>
         <div class="stat"><b id="stNewW">0</b><span>今日新词</span></div>
-        <div class="stat"><b id="stDueP">0</b><span>替换对待复习</span></div>
+        <div class="stat"><b id="stDueP">0</b><span>替换对复习</span></div>
+        <div class="stat"><b id="stDueWrong">0</b><span>错词待复习</span></div>
       </div>
       <div class="goalbar"><i id="goalBar" style="width:0%"></i></div>
       <div class="small" style="opacity:.85;margin-top:6px" id="goalTxt">今日目标 0 / 0</div>
@@ -42,6 +43,7 @@
       <div class="cta">
         <button class="btn" id="btnStartWord">背单词</button>
         <button class="btn ghost" id="btnStartPair">练替换对</button>
+        <button class="btn ghost" id="btnStartWrong">错词复习</button>
       </div>
     </div>
 
@@ -117,6 +119,26 @@
     <div class="card" id="quizStats"></div>
   </section>
 
+  <!-- ============ 阅读生词本 ============ -->
+  <section id="page-rv" class="page">
+    <h2 class="sec">阅读生词本</h2>
+    <div class="card tight" id="rvHead">
+      <div class="row" style="gap:6px">
+        <div class="grow">
+          <div style="font-weight:700;font-size:16px">共 <b id="rvCount">0</b> 词 · 来自 <b id="rvSrcCount">0</b> 篇文章</div>
+          <div class="small muted" style="margin-top:2px">浏览器划词插件自动同步，按来源文章分组</div>
+        </div>
+        <button class="btn plain sm" id="rvClear">清空</button>
+      </div>
+      <div class="search" style="margin-top:10px">
+        <span class="muted">🔍</span>
+        <input id="rvSearch" placeholder="搜索单词或释义…" autocomplete="off">
+      </div>
+    </div>
+    <div id="rvBody"></div>
+    <div class="footer-note">把读过的文章，变成自己的词库。</div>
+  </section>
+
   <!-- ============ 我的 ============ -->
   <section id="page-me" class="page">
     <h2 class="sec">学习统计</h2>
@@ -160,6 +182,10 @@
       <svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.8-4.5 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L3.3 9.4l6.1-.8L12 3z"/></svg>
       <span>练习</span><i class="dot"></i>
     </button>
+    <button data-tab="rv">
+      <svg viewBox="0 0 24 24"><path d="M6 4h12a1 1 0 011 1v14l-7-4-7 4V5a1 1 0 011-1z"/><path d="M9 9h6"/></svg>
+      <span>生词本</span><i class="dot"></i>
+    </button>
     <button data-tab="me">
       <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
       <span>我的</span><i class="dot"></i>
@@ -185,6 +211,7 @@
   <div class="mbox" id="modalBox"></div>
 </div>
 
+<script src="cloud-sdk.js"></script>
 <script src="data.js"></script>
 <script src="app.js"></script>
 </body>

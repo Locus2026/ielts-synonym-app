@@ -43,6 +43,8 @@
   var modalSenseIdx = 0;
   var W_STEPS = [0, 1, 2, 4, 7, 15, 30, 60];
   var P_STEPS = [0, 1, 3, 7, 14, 30];
+  // 艾宾浩斯遗忘曲线：错词复习间隔（天）。答对进入下一档，答错回到第 0 档当天重学
+  var EB_STEPS = [0, 1, 2, 4, 7, 15, 30];
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
@@ -77,13 +79,48 @@
       if (o && o.v === 1) {
         o.set = o.set || { nw: 15, np: 25 };
         if (o.set.scope == null) o.set.scope = 'all';
-        o.items = o.items || {}; o.hist = o.hist || {}; o.wrong = o.wrong || {};
+        o.items = o.items || {}; o.hist = o.hist || {}; o.wrong = o.wrong || {}; o.review = o.review || {}; o.rv = o.rv || [];
         return o;
       }
     } catch (e) { }
-    return { v: 1, set: { nw: 15, np: 25, scope: 'all' }, items: {}, hist: {}, wrong: {} };
+    return { v: 1, set: { nw: 15, np: 25, scope: 'all' }, items: {}, hist: {}, wrong: {}, review: {}, rv: [] };
   }
-  function save() { try { localStorage.setItem(LS, JSON.stringify(DB)); } catch (e) { } }
+  function save() { try { localStorage.setItem(LS, JSON.stringify(DB)); } catch (e) { } syncCloud(); }
+  // ---------- 云同步：把学习进度快照上报到云端（供定时提醒读取具体数字） ----------
+  var cloud = null;
+  function initCloud() {
+    try {
+      if (window.WorkBuddyCloud && window.WorkBuddyCloud.createWorkBuddyCloud) {
+        cloud = window.WorkBuddyCloud.createWorkBuddyCloud({
+          endpoint: 'https://ielts-synonym-538.app.workbuddy.host',
+          oauthRelayBaseUrl: 'https://www.workbuddy.cn/v2/as/genie-baas/oauth',
+          publishableKey: 'wbpk_j4QXxGSQB4pFHKW5Gn0tLg_vS8KdLdMcUnj4UWvdEm291LtmV3K61UQ'
+        });
+      }
+    } catch (e) { cloud = null; }
+  }
+  var cloudTimer = null;
+  function syncCloud() {
+    if (!cloud) return;
+    if (cloudTimer) return; // 已有待同步任务，合并本次变更
+    cloudTimer = setTimeout(function () {
+      cloudTimer = null;
+      try {
+        var payload = {
+          key: 'default',
+          due_words: dueWords().length,
+          due_pairs: duePairs().length,
+          new_words: newWordsRemain(),
+          wrong_due: dueWrong().length,
+          wrong_total: Object.keys(DB.wrong || {}).length,
+          learned: learnedWordCount()
+        };
+        cloud.database.from('study_progress').upsert(payload).then(function (r) {
+          if (r && r.error) { try { console.warn('云同步失败', r.error.message); } catch (e) { } }
+        }).catch(function () { });
+      } catch (e) { }
+    }, 2500);
+  }
   function hist() {
     var t = today();
     if (!DB.hist[t]) DB.hist[t] = { w: 0, p: 0, nw: 0, np: 0, qc: 0, qt: 0 };
@@ -104,7 +141,17 @@
     else { it.st = 0; it.due = today(); it.wrong = (it.wrong || 0) + 1; }
     save();
   }
-  function addWrong(id) { DB.wrong[id] = (DB.wrong[id] || 0) + 1; }
+  function addWrong(id) {
+    DB.wrong[id] = (DB.wrong[id] || 0) + 1;
+    // 错词进入艾宾浩斯复习队列：首次答错即入队，当天开始第一轮复习
+    if (!DB.review[id]) DB.review[id] = { s: 0, due: today(), n: 1 };
+  }
+  function dueWrong() {
+    var t = today();
+    return Object.keys(DB.review).filter(function (id) {
+      return DB.review[id].due <= t && (WMAP[id] || PMAP[id]);
+    }).sort(function (a, b) { return DB.review[a].due < DB.review[b].due ? -1 : 1; });
+  }
   function statusOf(id) {
     var it = DB.items[id];
     if (!it || !it.reps) return 'new';
@@ -211,6 +258,7 @@
     if (tab === 'words') renderWords();
     if (tab === 'pairs') renderPairs(true);
     if (tab === 'quiz') renderQuizPage();
+    if (tab === 'rv') renderRv();
     if (tab === 'me') renderMe();
   }
   $$('.nav button').forEach(function (b) { b.addEventListener('click', function () { switchTab(b.getAttribute('data-tab')); }); });
@@ -238,10 +286,11 @@
       sf += '<button class="fchip' + (sc === c.id ? ' on' : '') + '" data-scope="' + c.id + '" title="' + esc(c.name) + '">' + chLabel(c.id) + ' ' + c.n + '</button>';
     });
     $('#scopeFilters').innerHTML = sf;
-    var dw = dueWords(), nw = newWordsRemain(), dp = duePairs(), np = newPairsRemain();
+    var dw = dueWords(), nw = newWordsRemain(), dp = duePairs(), np = newPairsRemain(), dwr = dueWrong().length;
     $('#stDueW').textContent = dw.length;
     $('#stNewW').textContent = nw;
     $('#stDueP').textContent = dp.length;
+    $('#stDueWrong').textContent = dwr;
     var done = hist().w + hist().p;
     var goal = dw.length + nw + dp.length + Math.min(np, 25);
     $('#goalBar').style.width = (goal ? Math.min(100, Math.round(done / goal * 100)) : 100) + '%';
@@ -251,6 +300,7 @@
     $('#btnStartWord').textContent = (dw.length + Math.min(nw, newWords().length)) ? '背单词 (' + (dw.length + Math.min(nw, newWords().length)) + ')' : '背单词';
     var pc = dp.length + Math.min(np, 24);
     $('#btnStartPair').textContent = pc ? '练替换对 (' + pc + ')' : '练替换对';
+    $('#btnStartWrong').textContent = dwr ? '错词复习 (' + dwr + ')' : '错词复习';
     // 章节进度
     var tp = '';
     CHAPS.forEach(function (c) {
@@ -287,6 +337,7 @@
   }
   $('#btnStartWord').addEventListener('click', function () { startWordSession(); });
   $('#btnStartPair').addEventListener('click', function () { startPairSession(); });
+  $('#btnStartWrong').addEventListener('click', function () { startWrongReview(); });
   var sfEl = $('#scopeFilters');
   if (sfEl) sfEl.addEventListener('click', function (e) {
     var b = e.target.closest('.fchip'); if (!b) return;
@@ -341,7 +392,7 @@
   }
   function renderWordCard() {
     var s = SESS;
-    if (s.i >= s.q.length) return finishWordSession();
+    if (s.i >= s.q.length) return (s.type === 'wrong' ? finishWrongReview() : finishWordSession());
     var id = s.q[s.i], w = wOf(id), it = DB.items[id];
     if (!w) { s.i++; return renderWordCard(); }
     if (s.curWordId !== id) { s.curWordId = id; s.senseIdx = 0; }
@@ -385,10 +436,11 @@
       b.addEventListener('click', function (e) { e.stopPropagation(); s.senseIdx = +b.getAttribute('data-si'); renderWordCard(); });
     });
     if (s.revealed) {
+      var grader = s.type === 'wrong' ? gradeWrong : gradeWord;
       $$('.rate button').forEach(function (b) {
         b.addEventListener('click', function () {
           var g = +b.getAttribute('data-g');
-          gradeWord(id, g);
+          grader(id, g);
         });
       });
       var nc = $('.fc .word'); if (nc) nc.addEventListener('click', function (e) { e.stopPropagation(); });
@@ -514,6 +566,7 @@
       var isNew = !(DB.items[id] && DB.items[id].reps);
       rateSR(id, g, W_STEPS);
       if (isNew) h.nw++;
+      if (g === 0) addWrong(id); // 背单词点「不认识」也进艾宾浩斯错词复习队列
       if (g === 2 && DB.wrong[id]) { DB.wrong[id] = Math.max(0, DB.wrong[id] - 1); if (!DB.wrong[id]) delete DB.wrong[id]; }
     }
     // 不认识的词（含同义词延伸卡）本轮末再出现一次
@@ -564,7 +617,7 @@
   }
   function renderPairCard() {
     var s = SESS;
-    if (s.i >= s.q.length) return finishPairSession();
+    if (s.i >= s.q.length) return (s.type === 'wrong' ? finishWrongReview() : finishPairSession());
     var id = s.q[s.i], p = PMAP[id];
     setProg(s.i, s.q.length);
     var h = '<div class="fc" id="fc">' +
@@ -580,10 +633,11 @@
     $('#sheetBody').innerHTML = h;
     $('#fc').addEventListener('click', function () { if (!s.revealed) { s.revealed = true; renderPairCard(); } });
     if (s.revealed) {
+      var grader = s.type === 'wrong' ? gradeWrong : gradePair;
       $$('.rate button').forEach(function (b) {
         b.addEventListener('click', function () {
           var g = +b.getAttribute('data-g');
-          gradePair(id, g);
+          grader(id, g);
         });
       });
     }
@@ -612,6 +666,75 @@
       '<div><b style="color:var(--bad)">' + s.stats[0] + '</b><span>没想起来</span></div></div>' +
       '<div class="row" style="gap:10px;margin-top:16px"><button class="btn ghost grow" id="sumAgain">再来一组</button><button class="btn grow" id="sumBack">返回</button></div></div>';
     $('#sumAgain').addEventListener('click', function () { startPairSession(); });
+    $('#sumBack').addEventListener('click', closeSheet);
+  }
+
+  // =====================================================================
+  //  错词复习（艾宾浩斯遗忘曲线）
+  // =====================================================================
+  function startWrongReview() {
+    var ids = dueWrong();
+    if (!ids.length) {
+      openSheet('错词复习');
+      $('#sheetBody').innerHTML = '<div class="sum"><div class="big">✓</div>' +
+        '<div style="font-weight:650;margin-top:6px">暂无到期错词</div>' +
+        '<div class="muted small" style="margin-top:8px">答错的词会按艾宾浩斯遗忘曲线（1·2·4·7·15·30 天）自动排期，到期后在这里复习。</div>' +
+        '<div style="margin-top:16px"><button class="btn block" id="sumBack">返回</button></div></div>';
+      setProg(0, 0);
+      $('#sumBack').addEventListener('click', closeSheet);
+      return;
+    }
+    SESS = { type: 'wrong', q: ids, i: 0, revealed: false, requeued: {}, stats: { 0: 0, 1: 0, 2: 0 } };
+    openSheet('错词复习');
+    renderWrongCard();
+  }
+  function renderWrongCard() {
+    var s = SESS;
+    if (s.i >= s.q.length) return finishWrongReview();
+    var id = s.q[s.i];
+    if (!WMAP[id] && !PMAP[id]) { s.i++; return renderWrongCard(); }
+    setProg(s.i, s.q.length);
+    // 单词错词 → 词卡；替换对错词 → 对卡（评分均已分派到 gradeWrong）
+    if (WMAP[id]) renderWordCard(); else renderPairCard();
+  }
+  function gradeWrong(id, g) {
+    var s = SESS;
+    // 同步喂给正常 SRS（背单词/替换对主线），避免两个队列互相打架
+    rateSR(id, g, WMAP[id] ? W_STEPS : P_STEPS);
+    var r = DB.review[id] || (DB.review[id] = { s: 0, due: today(), n: 0 });
+    if (g === 2) {
+      r.s = Math.min(r.s + 1, EB_STEPS.length - 1);
+      r.due = addDays(today(), EB_STEPS[r.s]);
+      if (DB.wrong[id]) { DB.wrong[id] = Math.max(0, DB.wrong[id] - 1); if (!DB.wrong[id]) delete DB.wrong[id]; }
+    } else if (g === 1) {
+      r.due = addDays(today(), 1);
+    } else {
+      r.s = 0; r.due = today(); r.n = (r.n || 0) + 1;
+      DB.wrong[id] = (DB.wrong[id] || 0) + 1;
+      if (!s.requeued[id]) { s.requeued[id] = 1; s.q.push(id); }
+    }
+    var h = hist(); h.w++;
+    s.stats[g]++;
+    s.i++; s.revealed = false;
+    save();
+    renderWrongCard();
+  }
+  function finishWrongReview() {
+    var s = SESS;
+    setProg(1, 1);
+    $('#sheetProg').style.width = '100%';
+    $('#sheetCount').textContent = '完成';
+    var due = dueWrong().length;
+    $('#sheetBody').innerHTML = '<div class="sum"><div class="big">🎯</div>' +
+      '<div style="font-weight:700;font-size:17px;margin-top:4px">本轮错词复习完成</div>' +
+      '<div class="row-stats"><div><b>' + (s.stats[2] + s.stats[1] + s.stats[0]) + '</b><span>本轮</span></div>' +
+      '<div><b style="color:var(--good)">' + s.stats[2] + '</b><span>已掌握</span></div>' +
+      '<div><b style="color:var(--bad)">' + s.stats[0] + '</b><span>仍不认识</span></div></div>' +
+      '<div class="muted small" style="line-height:1.7">' +
+      '复习间隔按艾宾浩斯遗忘曲线：1 → 2 → 4 → 7 → 15 → 30 天。答对进入下一档，答错回到当天重学。<br>' +
+      (due ? '还有 <b>' + due + '</b> 个错词今天待复习（本轮答错的已重新排到今天）。' : '今天到期的错词已全部清完。') + '</div>' +
+      '<div class="row" style="gap:10px;margin-top:16px"><button class="btn ghost grow" id="sumAgain">再来一组</button><button class="btn grow" id="sumBack">返回</button></div></div>';
+    $('#sumAgain').addEventListener('click', function () { startWrongReview(); });
     $('#sumBack').addEventListener('click', closeSheet);
   }
 
@@ -1043,10 +1166,12 @@
         var p = PMAP[id];
         return '<div class="item" data-pair="' + id + '" style="padding:9px 2px"><div class="row"><div class="grow"><div class="pairq" style="font-size:14px">' + esc(p.q) + cnt + '</div><div class="pairp">↔ ' + esc(p.p) + '</div></div><div class="arrow">›</div></div></div>';
       }).join('');
-      h += '<div style="padding:10px 2px 2px;display:flex;gap:8px;flex-wrap:wrap"><span class="muted small" style="flex:1">共 ' + wk.length + ' 个错题</span><button class="btn plain sm" id="clearWrong">清空错题本</button></div>';
+      var dwrN = dueWrong().length;
+      h += '<div style="padding:10px 2px 2px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="muted small" style="flex:1">共 ' + wk.length + ' 个错题</span><button class="btn sm" id="startWrongBtn">错词复习' + (dwrN ? ' (' + dwrN + ')' : '') + '</button><button class="btn plain sm" id="clearWrong">清空错题本</button></div>';
       $('#wrongBox').innerHTML = h;
+      $('#startWrongBtn').addEventListener('click', function () { startWrongReview(); });
       $('#clearWrong').addEventListener('click', function () {
-        if (confirm('清空错题本？')) { DB.wrong = {}; save(); renderQuizPage(); }
+        if (confirm('清空错题本（同时清空错词复习计划）？')) { DB.wrong = {}; DB.review = {}; save(); renderQuizPage(); }
       });
     }
     var h = hist();
@@ -1282,12 +1407,191 @@
   });
   $('#btnReset').addEventListener('click', function () {
     if (confirm('确定清空全部学习进度？此操作不可恢复。')) {
-      DB = { v: 1, set: { nw: 15, np: 25, scope: 'all' }, items: {}, hist: {}, wrong: {} };
+      DB = { v: 1, set: { nw: 15, np: 25, scope: 'all' }, items: {}, hist: {}, wrong: {}, review: {}, rv: DB.rv || [] };
       save(); renderMe(); renderHome(); renderWords(); renderQuizPage(); renderPairs(true);
     }
   });
 
+  // =====================================================================
+  //  阅读生词本（浏览器划词插件同步）
+  // =====================================================================
+  var RV_COLORS = { yellow: '#ffe066', green: '#a9f0b4', blue: '#a5dbff', pink: '#ffc4de', orange: '#ffcb8f' };
+  var rvQuery = '';
+  var rvWidMap = null;
+
+  function rvWid(word) {
+    if (!rvWidMap) {
+      rvWidMap = {};
+      WORDS.forEach(function (w) { rvWidMap[String(w.w).toLowerCase()] = w.id; });
+    }
+    return rvWidMap[String(word || '').toLowerCase()] || null;
+  }
+  function rvFmtTime(ts) {
+    var d = new Date(ts || Date.now());
+    return (d.getMonth() + 1) + '月' + d.getDate() + '日';
+  }
+  function rvFromRow(r) {
+    return {
+      id: r.id, word: r.word || '', note: r.note || '', ipa: r.ipa || '', color: r.color || 'yellow',
+      srcTitle: r.source_title || '', srcUrl: r.source_url || '', srcSite: r.source_site || '',
+      ctx: r.context || '', addedAt: r.added_at ? new Date(r.added_at).getTime() : Date.now(), mastered: !!r.mastered
+    };
+  }
+  function rvToRow(v) {
+    return {
+      id: v.id, word: v.word, note: v.note || '', ipa: v.ipa || '', color: v.color || 'yellow',
+      source_title: v.srcTitle || '', source_url: v.srcUrl || '', source_site: v.srcSite || '',
+      context: v.ctx || '', added_at: new Date(v.addedAt || Date.now()).toISOString(), mastered: !!v.mastered
+    };
+  }
+
+  function rvMerge(items) {
+    if (!items || !items.length) return 0;
+    var map = {}; DB.rv.forEach(function (x) { map[x.id] = x; });
+    var n = 0;
+    items.forEach(function (it) {
+      if (!it || !it.id || !it.word) return;
+      var cur = map[it.id];
+      if (!cur) { DB.rv.push(it); map[it.id] = it; n++; return; }
+      if (!cur.note && it.note) cur.note = it.note;
+      if (!cur.ipa && it.ipa) cur.ipa = it.ipa;
+      if (!cur.ctx && it.ctx) cur.ctx = it.ctx;
+      if (!cur.srcTitle && it.srcTitle) cur.srcTitle = it.srcTitle;
+      if (it.color) cur.color = it.color;
+      if (it.mastered) cur.mastered = true;
+    });
+    if (n) save();
+    return n;
+  }
+
+  function rvPushRows(rows) {
+    if (!cloud) return Promise.resolve(false);
+    try {
+      return cloud.database.from('reading_vocab').upsert(rows).then(function (r) {
+        if (r && r.error) { try { console.warn('生词本云同步失败', r.error.message); } catch (e) { } return false; }
+        return true;
+      }).catch(function () { return false; });
+    } catch (e) { return Promise.resolve(false); }
+  }
+
+  function rvPull() {
+    if (!cloud) return;
+    try {
+      cloud.database.from('reading_vocab').select('*').order('added_at', { ascending: false }).then(function (r) {
+        if (!r || r.error || !r.data) return;
+        var cloudItems = r.data.map(rvFromRow);
+        rvMerge(cloudItems);
+        var cids = {}; r.data.forEach(function (x) { cids[x.id] = 1; });
+        var missing = DB.rv.filter(function (x) { return !cids[x.id]; }).map(rvToRow);
+        if (missing.length) rvPushRows(missing);
+        if (curTab === 'rv') renderRv();
+      }).catch(function () { });
+    } catch (e) { }
+  }
+
+  // 接收插件 content script 通过 postMessage 送来的生词
+  window.addEventListener('message', function (e) {
+    if (e.source !== window || e.origin !== location.origin) return;
+    var m = e.data;
+    if (!m || m.channel !== 'iete-vocab-sync' || !Array.isArray(m.items)) return;
+    var rows = m.items.filter(function (x) { return x && x.id && x.word; }).map(function (x) {
+      return {
+        id: String(x.id), word: String(x.word), note: x.note || '', ipa: x.ipa || '', color: x.color || 'yellow',
+        source_title: x.source_title || '', source_url: x.source_url || '', source_site: x.source_site || '',
+        context: x.context || '', added_at: x.added_at || new Date().toISOString(), mastered: !!x.mastered
+      };
+    });
+    if (!rows.length) return;
+    rvMerge(rows.map(rvFromRow));
+    if (curTab === 'rv') renderRv();
+    rvPushRows(rows).then(function (ok) {
+      window.postMessage({ channel: 'iete-vocab-ack', token: m.token, ids: rows.map(function (x) { return x.id; }), cloud: !!ok }, location.origin);
+    });
+  });
+
+  function renderRv() {
+    var list = DB.rv || [];
+    var q = rvQuery.trim().toLowerCase();
+    var filtered = q ? list.filter(function (x) {
+      return (x.word || '').toLowerCase().indexOf(q) >= 0 || (x.note || '').toLowerCase().indexOf(q) >= 0 || (x.srcTitle || '').toLowerCase().indexOf(q) >= 0;
+    }) : list.slice();
+    var groups = {}, order = [];
+    filtered.forEach(function (x) {
+      var k = x.srcUrl || 'unknown';
+      if (!groups[k]) { groups[k] = { srcUrl: x.srcUrl || '', srcTitle: x.srcTitle || '', srcSite: x.srcSite || '', items: [] }; order.push(k); }
+      groups[k].items.push(x);
+    });
+    order.sort(function (a, b) {
+      var ta = Math.max.apply(null, groups[a].items.map(function (x) { return x.addedAt || 0; }));
+      var tb = Math.max.apply(null, groups[b].items.map(function (x) { return x.addedAt || 0; }));
+      return tb - ta;
+    });
+    $('#rvCount').textContent = list.length;
+    $('#rvSrcCount').textContent = Object.keys(list.reduce(function (m, x) { m[x.srcUrl || 'unknown'] = 1; return m; }, {})).length;
+    var html = '';
+    order.forEach(function (k) {
+      var g = groups[k];
+      var host = '';
+      try { host = g.srcUrl ? new URL(g.srcUrl).host : ''; } catch (e) { }
+      if (!host) host = g.srcSite || '';
+      var title = g.srcTitle || host || '未知来源';
+      var latest = Math.max.apply(null, g.items.map(function (x) { return x.addedAt || 0; }));
+      html += '<div class="rv-grp">';
+      html += '<div class="rv-src">' +
+        (g.srcUrl ? '<a href="' + esc(g.srcUrl) + '" target="_blank" rel="noopener">' + esc(title) + '</a>' : '<b>' + esc(title) + '</b>') +
+        '<div class="rv-meta">' + esc(host) + ' · ' + rvFmtTime(latest) + ' 收词 · ' + g.items.length + ' 词</div></div>';
+      g.items.sort(function (a, b) { return (b.addedAt || 0) - (a.addedAt || 0); });
+      g.items.forEach(function (x) {
+        var wid = rvWid(x.word);
+        html += '<div class="rv-item">' +
+          '<i class="rv-dot" style="background:' + (RV_COLORS[x.color] || RV_COLORS.yellow) + '"></i>' +
+          '<div class="rv-main">' +
+          '<div class="rv-w">' + (wid ? '<span class="rv-link" data-word="' + esc(wid) + '">' + esc(x.word) + '</span>' : esc(x.word)) +
+          (x.ipa ? '<span class="rv-ipa">/' + esc(x.ipa) + '/</span>' : '') +
+          (wid ? '<span class="rv-tag">词库收录</span>' : '') + '</div>' +
+          '<div class="rv-m">' + esc(x.note || '—') + '</div>' +
+          (x.ctx ? '<div class="rv-ctx" title="' + esc(x.ctx) + '">…' + esc(x.ctx) + '…</div>' : '') +
+          '</div>' +
+          '<button class="rv-del" data-rv-del="' + esc(x.id) + '" title="移出生词本">✕</button>' +
+          '</div>';
+      });
+      html += '</div>';
+    });
+    if (!order.length) {
+      html = '<div class="card empty-rv">' + (list.length ? '没有匹配的单词' : '生词本还是空的。<br>装好「雅思阅读划词生词本」Chrome 插件后，在英文网页划词高亮，读完点「结束阅读收词」，单词就会自动出现在这里，并标注来源文章。') + '</div>';
+    }
+    $('#rvBody').innerHTML = html;
+  }
+
+  document.addEventListener('click', function (e) {
+    var del = e.target.closest && e.target.closest('[data-rv-del]');
+    if (del) {
+      var id = del.getAttribute('data-rv-del');
+      DB.rv = (DB.rv || []).filter(function (x) { return x.id !== id; });
+      save(); renderRv();
+      if (cloud) { try { cloud.database.from('reading_vocab').delete().eq('id', id).then(function () { }).catch(function () { }); } catch (err) { } }
+    }
+  });
+
+  var rvInit = false;
+  function initRv() {
+    if (rvInit) return; rvInit = true;
+    var s = $('#rvSearch');
+    if (s) s.addEventListener('input', function (e) { rvQuery = e.target.value || ''; renderRv(); });
+    var c = $('#rvClear');
+    if (c) c.addEventListener('click', function () {
+      if (!DB.rv || !DB.rv.length) return;
+      if (!confirm('清空阅读生词本（共 ' + DB.rv.length + ' 词）？此操作会同时删除云端记录，不可恢复。')) return;
+      var ids = DB.rv.map(function (x) { return x.id; });
+      DB.rv = []; save(); renderRv();
+      if (cloud) { try { cloud.database.from('reading_vocab').delete().in('id', ids).then(function () { }).catch(function () { }); } catch (e) { } }
+    });
+    rvPull();
+  }
+
   // ---------- 初始化 ----------
+  initCloud();
+  initRv();
   renderHome();
   renderWords();
   renderQuizPage();
