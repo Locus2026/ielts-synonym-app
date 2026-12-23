@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<meta name="theme-color" content="#6a48d1">
+<title>雅思阅读同义词 · 538考点词与剑雅替换对</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236a48d1'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23fff'%3E538%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+<div class="app">
+  <div class="top">
+    <div class="brand">
+      <div class="brand-mark">538</div>
+      <div>
+        <div class="brand-title">雅思阅读同义词</div>
+        <div class="brand-sub">考点词真经 · 第1–5章 · 剑雅替换对</div>
+      </div>
+    </div>
+    <div class="chip-daily" id="streakChip">连续 0 天</div>
+  </div>
+
+  <!-- ============ 首页 ============ -->
+  <section id="page-home" class="page on">
+    <div class="hero">
+      <div class="hd">
+        <div>
+          <div class="date" id="homeDate"></div>
+          <h1 id="homeGreet">今天也要背同义词</h1>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b id="stDueW">0</b><span>单词待复习</span></div>
+        <div class="stat"><b id="stNewW">0</b><span>今日新词</span></div>
+        <div class="stat"><b id="stDueP">0</b><span>替换对待复习</span></div>
+      </div>
+      <div class="goalbar"><i id="goalBar" style="width:0%"></i></div>
+      <div class="small" style="opacity:.85;margin-top:6px" id="goalTxt">今日目标 0 / 0</div>
+      <div class="filters in-hero" id="scopeFilters"></div>
+      <div class="cta">
+        <button class="btn" id="btnStartWord">背单词</button>
+        <button class="btn ghost" id="btnStartPair">练替换对</button>
+      </div>
+    </div>
+
+    <h2 class="sec">专项练习</h2>
+    <div class="grid2">
+      <div class="mode" data-mode="choice"><div class="ico c-purple">选</div><b>同义四选一</b><span>看词选同义，练反应</span></div>
+      <div class="mode" data-mode="match"><div class="ico c-teal">配</div><b>同义配对</b><span>5组词 ↔ 同义，连对</span></div>
+      <div class="mode" data-mode="spell"><div class="ico c-amber">拼</div><b>拼写挑战</b><span>看释义与音标拼单词</span></div>
+      <div class="mode" data-mode="pchoice"><div class="ico c-pink">换</div><b>替换对四选一</b><span>题目 → 选原文表达</span></div>
+    </div>
+
+    <h2 class="sec">章节进度</h2>
+    <div class="card">
+      <div class="tiers" id="tierProgress"></div>
+      <div class="divider"></div>
+      <div class="row small muted">
+        <span id="overallTxt">已学 0 / 4351</span>
+        <span class="grow"></span>
+        <span id="accTxt">正确率 —</span>
+      </div>
+    </div>
+
+    <h2 class="sec">继续学习</h2>
+    <div class="card tight" id="recentBox"></div>
+    <div class="footer-note">词条整理自《雅思阅读538考点词真经（剑19版）》第1–5章，同义替换对为第6章剑雅真题，仅供个人学习使用。<br>第2–5章的同近义词、音标与常用短语来自在线词典补充，非原书内容。</div>
+  </section>
+
+  <!-- ============ 词库 ============ -->
+  <section id="page-words" class="page">
+    <div class="search" style="margin-top:6px">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#9a94b5" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="wordSearch" placeholder="搜单词、释义或同义词" autocomplete="off">
+    </div>
+    <div class="filters" id="wordFilters"></div>
+    <div class="filters" id="wordGroups" style="display:none;margin-top:2px"></div>
+    <div class="small muted" id="wordCount" style="margin:8px 4px 0"></div>
+    <div class="list" id="wordList" style="margin-top:8px"></div>
+    <div style="text-align:center;margin-top:12px" id="wordMoreWrap"></div>
+  </section>
+
+  <!-- ============ 替换对 ============ -->
+  <section id="page-pairs" class="page">
+    <div class="search" style="margin-top:6px">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#9a94b5" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="pairSearch" placeholder="搜题目或原文表达" autocomplete="off">
+    </div>
+    <div class="filters" id="pairKind">
+      <button class="fchip on" data-k="all">全部</button>
+      <button class="fchip" data-k="A">A类</button>
+      <button class="fchip" data-k="G">G类</button>
+      <button class="fchip" data-k="anti">含反义</button>
+    </div>
+    <div class="filters" id="pairCam" style="margin-top:4px"></div>
+    <div class="small muted" id="pairCount" style="margin:8px 4px 0"></div>
+    <div class="list" id="pairList" style="margin-top:8px"></div>
+    <div style="text-align:center;margin-top:12px" id="pairMoreWrap"></div>
+  </section>
+
+  <!-- ============ 练习 ============ -->
+  <section id="page-quiz" class="page">
+    <h2 class="sec">专项练习</h2>
+    <div class="grid2">
+      <div class="mode" data-mode="choice"><div class="ico c-purple">选</div><b>同义四选一</b><span>看考点词，选同义替换（10题）</span></div>
+      <div class="mode" data-mode="match"><div class="ico c-teal">配</div><b>同义配对</b><span>5组词 ↔ 同义，限时连对</span></div>
+      <div class="mode" data-mode="spell"><div class="ico c-amber">拼</div><b>拼写挑战</b><span>看释义与音标，拼出单词（10题）</span></div>
+      <div class="mode" data-mode="pchoice"><div class="ico c-pink">换</div><b>替换对四选一</b><span>给题目，选原文表达（10题）</span></div>
+    </div>
+    <h2 class="sec">错题本</h2>
+    <div class="card tight" id="wrongBox"></div>
+    <h2 class="sec">练习记录</h2>
+    <div class="card" id="quizStats"></div>
+  </section>
+
+  <!-- ============ 我的 ============ -->
+  <section id="page-me" class="page">
+    <h2 class="sec">学习统计</h2>
+    <div class="card" id="meStats"></div>
+    <h2 class="sec">近 14 天</h2>
+    <div class="card">
+      <div class="bars" id="chartBars"></div>
+    </div>
+    <h2 class="sec">掌握度分布</h2>
+    <div class="card" id="masterDist"></div>
+    <h2 class="sec">设置</h2>
+    <div class="card">
+      <div class="setting"><span>每日新词量</span><input id="setNewW" type="number" min="5" max="120" step="5"></div>
+      <div class="setting"><span>每日新替换对</span><input id="setNewP" type="number" min="5" max="150" step="5"></div>
+      <div class="setting"><span>连续打卡（天）</span><b id="setStreak">0</b></div>
+      <div class="setting"><span>当前背词范围</span><b id="setScope">全部</b></div>
+      <div class="divider"></div>
+      <button class="btn danger block sm" id="btnReset">清空全部学习进度</button>
+      <div class="small muted" style="margin-top:10px;line-height:1.7">数据只保存在当前浏览器（localStorage），换设备或清缓存不会同步。建议用同一个浏览器持续学习。<br>词表来源：《雅思阅读538考点词真经（剑19版）》第1–5章，替换对为第6章；第2–5章同近义词、音标与常用短语为在线词典补充，非原书内容。</div>
+    </div>
+    <div class="footer-note">祝福你，早日和雅思分手。</div>
+  </section>
+</div>
+
+<!-- 底部导航 -->
+<nav class="nav">
+  <div class="nav-in">
+    <button data-tab="home" class="on">
+      <svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 10v9a1 1 0 001 1h10a1 1 0 001-1v-9"/></svg>
+      <span>首页</span><i class="dot"></i>
+    </button>
+    <button data-tab="words">
+      <svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3V4z"/><path d="M5 17a3 3 0 013-3h11"/></svg>
+      <span>词库</span><i class="dot"></i>
+    </button>
+    <button data-tab="pairs">
+      <svg viewBox="0 0 24 24"><path d="M4 7h9"/><path d="M9 4l4 3-4 3"/><path d="M20 17h-9"/><path d="M15 14l-4 3 4 3"/></svg>
+      <span>替换对</span><i class="dot"></i>
+    </button>
+    <button data-tab="quiz">
+      <svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.8-4.5 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L3.3 9.4l6.1-.8L12 3z"/></svg>
+      <span>练习</span><i class="dot"></i>
+    </button>
+    <button data-tab="me">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+      <span>我的</span><i class="dot"></i>
+    </button>
+  </div>
+</nav>
+
+<!-- 学习/测验全屏层 -->
+<div class="overlay" id="overlay">
+  <div class="sheet">
+    <div class="sheet-hd">
+      <b id="sheetTitle">学习</b>
+      <div class="pbar"><i id="sheetProg" style="width:0%"></i></div>
+      <span class="small muted" id="sheetCount"></span>
+      <button class="x" id="sheetClose">✕</button>
+    </div>
+    <div class="sheet-bd" id="sheetBody"></div>
+  </div>
+</div>
+
+<!-- 单词详情 / 弹窗 -->
+<div class="modal" id="modal">
+  <div class="mbox" id="modalBox"></div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

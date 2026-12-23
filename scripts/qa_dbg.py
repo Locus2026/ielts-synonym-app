@@ -1,0 +1,21 @@
+from playwright.sync_api import sync_playwright
+CHROME = r"C:/Program Files/Google/Chrome/Application/chrome.exe"
+with sync_playwright() as pw:
+    br = pw.chromium.launch(executable_path=CHROME, headless=True)
+    pg = br.new_context(viewport={"width":390,"height":844}).new_page()
+    pg.on("pageerror", lambda e: print("PAGEERR:", e.stack if hasattr(e,'stack') else e))
+    pg.on("console", lambda m: print("CONSOLE:", m.type, m.text) if m.type=='error' else None)
+    pg.goto("http://127.0.0.1:8766/index.html", wait_until="networkidle")
+    pg.wait_for_timeout(400)
+    print("ids:", pg.evaluate("['wordCount','pairCount','wordList','pairList','streakChip','wordMoreWrap','pairMoreWrap'].map(i=>i+':'+!!document.getElementById(i))"))
+    print("--- click words tab")
+    pg.click("nav button[data-tab='words']"); pg.wait_for_timeout(500)
+    print("rows:", pg.evaluate("document.querySelectorAll('#wordList .item').length"))
+    print("--- click pairs tab")
+    pg.click("nav button[data-tab='pairs']"); pg.wait_for_timeout(500)
+    print("rows:", pg.evaluate("document.querySelectorAll('#pairList .item').length"))
+    print("--- start word")
+    pg.click("nav button[data-tab='home']"); pg.wait_for_timeout(300)
+    pg.click("#btnStartWord"); pg.wait_for_timeout(500)
+    print("sheet:", pg.inner_text("#sheetBody")[:200].replace("\n"," / "))
+    br.close()

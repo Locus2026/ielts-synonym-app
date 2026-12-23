@@ -1,0 +1,1690 @@
+{
+ "accelerate": [
+  {
+   "e": "accelerate measure",
+   "z": "加快步调"
+  },
+  {
+   "e": "accelerate motion",
+   "z": "加速运动"
+  },
+  {
+   "e": "accelerate sb's departure",
+   "z": "使某人早些离去"
+  },
+  {
+   "e": "accelerate the heartbeat",
+   "z": "使心跳加速"
+  },
+  {
+   "e": "accelerate the pace",
+   "z": "加快步调"
+  },
+  {
+   "e": "accelerate the process",
+   "z": "加快进程"
+  },
+  {
+   "e": "accelerate the train",
+   "z": "使火车提速"
+  },
+  {
+   "e": "accelerate abruptly",
+   "z": "骤然加速"
+  }
+ ],
+ "accumulate": [
+  {
+   "e": "accumulate a fortune",
+   "z": "积蓄一笔财产"
+  },
+  {
+   "e": "accumulate a library",
+   "z": "集成书库"
+  },
+  {
+   "e": "accumulate a thick layer of dust",
+   "z": "积了厚厚的一层灰"
+  },
+  {
+   "e": "accumulate books",
+   "z": "收藏书籍"
+  },
+  {
+   "e": "accumulate earth and stones",
+   "z": "堆积泥土和石块"
+  },
+  {
+   "e": "accumulate evidence",
+   "z": "收集证据"
+  },
+  {
+   "e": "accumulate experience",
+   "z": "积累经验"
+  },
+  {
+   "e": "accumulate funds for",
+   "z": "为…积累资金"
+  }
+ ],
+ "adapt to": [
+  {
+   "e": "adapt something to",
+   "z": "使某事物适应…..."
+  },
+  {
+   "e": "adapt oneself to",
+   "z": "使适应"
+  }
+ ],
+ "addictive": [],
+ "adversity": [
+  {
+   "e": "companion in adversity",
+   "z": "患难朋友"
+  }
+ ],
+ "agreeable": [
+  {
+   "e": "agreeable person",
+   "z": "易相处的人"
+  },
+  {
+   "e": "mutually agreeable",
+   "z": "彼此适合地"
+  },
+  {
+   "e": "pleasantly agreeable",
+   "z": "和蔼可亲地"
+  },
+  {
+   "e": "quite agreeable",
+   "z": "完全同意"
+  },
+  {
+   "e": "agreeable to do sth",
+   "z": "欣然同意去做某事"
+  },
+  {
+   "e": "agreeable in manner",
+   "z": "举止娴静"
+  },
+  {
+   "e": "agreeable to a proposal",
+   "z": "赞同某项建议"
+  },
+  {
+   "e": "agreeable to the ear",
+   "z": "悦耳"
+  }
+ ],
+ "be consistent with": [],
+ "be liable to": [],
+ "be subject to": [],
+ "bungle": [],
+ "certify": [
+  {
+   "e": "certify a check",
+   "z": "证明支票非假"
+  },
+  {
+   "e": "certify sb's honesty",
+   "z": "证明某人诚实"
+  },
+  {
+   "e": "certify one's statement",
+   "z": "证实自己的说法"
+  },
+  {
+   "e": "certify the teachers",
+   "z": "给教师颁发证书"
+  },
+  {
+   "e": "certify for",
+   "z": "保证"
+  },
+  {
+   "e": "certify for sb's competence as a secretary",
+   "z": "保证能胜任此秘书工作"
+  },
+  {
+   "e": "certify to",
+   "z": "证明"
+  },
+  {
+   "e": "certify to sb's good character",
+   "z": "证明某人品德好"
+  }
+ ],
+ "commute": [
+  {
+   "e": "commute between〔from〕",
+   "z": "通勤于…之间"
+  },
+  {
+   "e": "commute into",
+   "z": "以…变成…"
+  },
+  {
+   "e": "commute to",
+   "z": "以…换成…"
+  }
+ ],
+ "comply with": [
+  {
+   "e": "comply with someone's request",
+   "z": "答应某人的请求..."
+  }
+ ],
+ "conceal": [
+  {
+   "e": "conceal one's anger",
+   "z": "隐藏怒气"
+  },
+  {
+   "e": "conceal present",
+   "z": "把礼物藏起来"
+  },
+  {
+   "e": "conceal the weapon",
+   "z": "隐藏武器"
+  },
+  {
+   "e": "conceal oneself behind the trees",
+   "z": "藏在树后"
+  },
+  {
+   "e": "conceal by the cloud",
+   "z": "被云遮住"
+  },
+  {
+   "e": "conceal from",
+   "z": "对…隐瞒"
+  },
+  {
+   "e": "conceal sth under a smile",
+   "z": "以微笑隐藏…"
+  }
+ ],
+ "considerable": [
+  {
+   "e": "considerable distance",
+   "z": "相当大的距离"
+  },
+  {
+   "e": "considerable expense",
+   "z": "相当大的花费"
+  },
+  {
+   "e": "considerable quantity",
+   "z": "相当大的数量"
+  },
+  {
+   "e": "considerable time",
+   "z": "相当长的一段时间"
+  },
+  {
+   "e": "considerable use",
+   "z": "相当大的用途"
+  }
+ ],
+ "constrain": [
+  {
+   "e": "constrain a cough",
+   "z": "忍住咳嗽"
+  },
+  {
+   "e": "constrain growth",
+   "z": "抑制生长"
+  },
+  {
+   "e": "constrain from",
+   "z": "强行制止"
+  }
+ ],
+ "controversial": [
+  {
+   "e": "non-controversial",
+   "z": "不会引起争论的..."
+  }
+ ],
+ "courtship": [
+  {
+   "e": "courtship behavior",
+   "z": "求偶行为"
+  },
+  {
+   "e": "courtship ritual",
+   "z": "求爱仪式"
+  },
+  {
+   "e": "courtship pattern",
+   "z": "求偶类型"
+  },
+  {
+   "e": "courtship coloration",
+   "z": "求偶色彩"
+  },
+  {
+   "e": "courtship display",
+   "z": "求爱表示"
+  },
+  {
+   "e": "courtship habit",
+   "z": "求偶习性"
+  },
+  {
+   "e": "courtship dance",
+   "z": "求偶舞"
+  }
+ ],
+ "credibility": [
+  {
+   "e": "credibility gap",
+   "z": "信用差距"
+  },
+  {
+   "e": "street credibility",
+   "z": "街头信誉"
+  },
+  {
+   "e": "street cred",
+   "z": "街头信誉"
+  },
+  {
+   "e": "model credibility",
+   "z": "模型可信度"
+  }
+ ],
+ "dazzle": [
+  {
+   "e": "dazzle the crowd",
+   "z": "使听众赞叹不已"
+  },
+  {
+   "e": "dazzle the young girl",
+   "z": "使那少女目眩"
+  },
+  {
+   "e": "dazzle fatally",
+   "z": "非常目眩"
+  },
+  {
+   "e": "dazzle hopelessly",
+   "z": "令人绝望地看不见"
+  },
+  {
+   "e": "dazzle suddenly",
+   "z": "突然目眩"
+  },
+  {
+   "e": "dazzle at success",
+   "z": "胜利使他头晕目眩"
+  },
+  {
+   "e": "dazzle by one's beauty",
+   "z": "为某人的美貌而神魂颠倒"
+  },
+  {
+   "e": "dazzle sb with one's oratory",
+   "z": "某人的口才使某人赞叹不已"
+  }
+ ],
+ "designate": [
+  {
+   "e": "designate the place",
+   "z": "指定地方"
+  },
+  {
+   "e": "designate the rank",
+   "z": "标明军衔"
+  },
+  {
+   "e": "designate road",
+   "z": "标明路线"
+  },
+  {
+   "e": "designate appropriately〔correctly〕",
+   "z": "正确地任命"
+  },
+  {
+   "e": "designate aptly",
+   "z": "适合地任命"
+  },
+  {
+   "e": "designate erroneously",
+   "z": "错误地任命"
+  },
+  {
+   "e": "designate properly",
+   "z": "恰当地任命"
+  },
+  {
+   "e": "designate specifically",
+   "z": "特殊地任命"
+  }
+ ],
+ "detain": [
+  {
+   "e": "detain the soldier",
+   "z": "扣押那士兵"
+  },
+  {
+   "e": "detain sb long",
+   "z": "耽搁某人很长时间"
+  },
+  {
+   "e": "detain accidentally",
+   "z": "偶尔耽搁"
+  },
+  {
+   "e": "detain honorably",
+   "z": "光荣地查明"
+  },
+  {
+   "e": "detain successfully",
+   "z": "成功地查出"
+  },
+  {
+   "e": "detain unhappily",
+   "z": "不高兴地延迟"
+  },
+  {
+   "e": "detain sb as hostage",
+   "z": "扣押某人做人质"
+  },
+  {
+   "e": "detain at a police station",
+   "z": "扣留在警察局里"
+  }
+ ],
+ "detect": [
+  {
+   "e": "detect an error",
+   "z": "查出一处错"
+  },
+  {
+   "e": "detect an imitation",
+   "z": "发现假冒品"
+  },
+  {
+   "e": "detect in",
+   "z": "在…发现〔觉察出〕"
+  }
+ ],
+ "determine": [
+  {
+   "e": "determine a company policy",
+   "z": "确定公司的方针"
+  },
+  {
+   "e": "determine a date",
+   "z": "确定日期"
+  },
+  {
+   "e": "determine a matter",
+   "z": "决定某事"
+  },
+  {
+   "e": "determine ability",
+   "z": "断定能力"
+  },
+  {
+   "e": "determine distances",
+   "z": "测定距离"
+  },
+  {
+   "e": "determine the direction of wind",
+   "z": "测定风向"
+  },
+  {
+   "e": "determine the facts",
+   "z": "确定事实"
+  },
+  {
+   "e": "determine the size of a room",
+   "z": "判断房间的大小"
+  }
+ ],
+ "devastate": [],
+ "disclose": [
+  {
+   "e": "disclose about",
+   "z": "透露…"
+  },
+  {
+   "e": "disclose sth to sb",
+   "z": "向某人泄露某事"
+  }
+ ],
+ "disrupt": [],
+ "distribute": [
+  {
+   "e": "distribute bonuses",
+   "z": "分发红利"
+  },
+  {
+   "e": "distribute cargoes",
+   "z": "分配货物"
+  },
+  {
+   "e": "distribute grain",
+   "z": "分粮食"
+  },
+  {
+   "e": "distribute leaflets",
+   "z": "散发传单"
+  },
+  {
+   "e": "distribute magazines",
+   "z": "分送杂志(给订户)"
+  },
+  {
+   "e": "distribute manure",
+   "z": "撒化肥"
+  },
+  {
+   "e": "distribute the paint",
+   "z": "调油漆"
+  },
+  {
+   "e": "distribute pictures",
+   "z": "分图片"
+  }
+ ],
+ "dramatic": [
+  {
+   "e": "dramatic art",
+   "z": "戏剧艺术"
+  },
+  {
+   "e": "dramatic changes",
+   "z": "日新月异的变化"
+  },
+  {
+   "e": "dramatic criticism",
+   "z": "戏剧评论"
+  },
+  {
+   "e": "dramatic event",
+   "z": "给人印象深刻的事件,富有戏剧性的场面"
+  },
+  {
+   "e": "dramatic performance",
+   "z": "戏剧表演"
+  },
+  {
+   "e": "dramatic society",
+   "z": "剧团"
+  }
+ ],
+ "eco-friendly": [],
+ "elusive": [],
+ "emphasize": [
+  {
+   "e": "emphasize the importance of sth",
+   "z": "强调某事的重要性"
+  },
+  {
+   "e": "emphasize repeatedly",
+   "z": "反复强调"
+  },
+  {
+   "e": "emphasize sth to sb",
+   "z": "向某人强调某事"
+  }
+ ],
+ "encyclopaedia": [],
+ "enormous": [
+  {
+   "e": "enormous quantity",
+   "z": "巨大的数量"
+  }
+ ],
+ "erode": [],
+ "erratically": [
+  {
+   "e": "erratic",
+   "z": "古怪的"
+  }
+ ],
+ "eventually": [
+  {
+   "e": "abandon eventually",
+   "z": "最终放弃"
+  },
+  {
+   "e": "balance eventually",
+   "z": "最终平衡"
+  },
+  {
+   "e": "become eventually",
+   "z": "终于成为"
+  },
+  {
+   "e": "begin eventually",
+   "z": "终于开始"
+  },
+  {
+   "e": "break eventually",
+   "z": "终于破损"
+  },
+  {
+   "e": "cease eventually",
+   "z": "最终停止"
+  },
+  {
+   "e": "die eventually",
+   "z": "最终死去"
+  },
+  {
+   "e": "eclipse eventually",
+   "z": "最后超过"
+  }
+ ],
+ "exaggerate": [
+  {
+   "e": "exaggerate one's achievements",
+   "z": "夸大某人的成就"
+  },
+  {
+   "e": "exaggerate the difficulties",
+   "z": "夸大困难"
+  },
+  {
+   "e": "exaggerate the faults",
+   "z": "夸大错误"
+  },
+  {
+   "e": "exaggerate a little",
+   "z": "夸大一点"
+  },
+  {
+   "e": "exaggerate somewhat",
+   "z": "有些言过其实"
+  },
+  {
+   "e": "exaggerate absurdly",
+   "z": "荒谬地夸大"
+  },
+  {
+   "e": "exaggerate crudely〔greatly〕",
+   "z": "过分夸张"
+  },
+  {
+   "e": "exaggerate grossly",
+   "z": "极其夸张"
+  }
+ ],
+ "exploit": [
+  {
+   "e": "exploit authority",
+   "z": "利用职权"
+  },
+  {
+   "e": "exploit one's authority for personal gains",
+   "z": "以权谋私"
+  },
+  {
+   "e": "exploit child labour",
+   "z": "剥削童工"
+  },
+  {
+   "e": "exploit one's friends",
+   "z": "利用自己的朋友"
+  },
+  {
+   "e": "exploit mine",
+   "z": "采矿"
+  },
+  {
+   "e": "exploit the oil under the sea",
+   "z": "开采海底石油"
+  },
+  {
+   "e": "exploit talents",
+   "z": "利用才能"
+  },
+  {
+   "e": "exploit worker",
+   "z": "剥削工人"
+  }
+ ],
+ "famine": [
+  {
+   "e": "cause famine",
+   "z": "引起饥荒"
+  },
+  {
+   "e": "die of famine",
+   "z": "饿死"
+  },
+  {
+   "e": "suffer from famine",
+   "z": "闹饥荒"
+  },
+  {
+   "e": "big famine",
+   "z": "大饥荒"
+  },
+  {
+   "e": "widespread famine",
+   "z": "蔓延甚广的饥荒"
+  },
+  {
+   "e": "worldwide famine",
+   "z": "世界性饥荒"
+  },
+  {
+   "e": "perish by〔with〕 famine",
+   "z": "饿死"
+  }
+ ],
+ "fertiliser": [],
+ "fulfil": [
+  {
+   "e": "fulfil one's ambition",
+   "z": "实现抱负"
+  },
+  {
+   "e": "fulfil one's duty",
+   "z": "履行职责"
+  },
+  {
+   "e": "fulfil the program",
+   "z": "完成计划"
+  },
+  {
+   "e": "fulfil the requirement",
+   "z": "满足要求"
+  },
+  {
+   "e": "fulfil admirably",
+   "z": "出色地履行"
+  },
+  {
+   "e": "fulfil exactly",
+   "z": "准确地履行"
+  }
+ ],
+ "hinder": [
+  {
+   "e": "hinder irritatingly",
+   "z": "令人不高兴地妨碍"
+  },
+  {
+   "e": "hinder painfully",
+   "z": "讨厌地阻碍"
+  },
+  {
+   "e": "hinder tremendously",
+   "z": "极大地阻碍"
+  },
+  {
+   "e": "hinder unendurably",
+   "z": "不可容忍地妨碍"
+  },
+  {
+   "e": "be hindered by",
+   "z": "被…所阻碍"
+  },
+  {
+   "e": "hinder from",
+   "z": "阻碍,使不能"
+  },
+  {
+   "e": "hinder in",
+   "z": "妨碍,暂时阻挡"
+  }
+ ],
+ "imitate": [
+  {
+   "e": "imitate marble",
+   "z": "仿大理石"
+  },
+  {
+   "e": "imitate way of doing things",
+   "z": "仿效行事方式"
+  },
+  {
+   "e": "imitate brilliantly",
+   "z": "惟妙惟肖地模仿"
+  },
+  {
+   "e": "imitate exactly",
+   "z": "学得一模一样"
+  },
+  {
+   "e": "imitate perfectly",
+   "z": "逼真地模仿"
+  },
+  {
+   "e": "imitate from sb",
+   "z": "向某人学习"
+  }
+ ],
+ "impair": [
+  {
+   "e": "impair sb's health",
+   "z": "损害某人的健康"
+  },
+  {
+   "e": "impair the hearing〔vision〕",
+   "z": "有损听觉〔视力〕"
+  }
+ ],
+ "impressive": [
+  {
+   "e": "impressive ceremony",
+   "z": "给人以深刻印象的典礼"
+  },
+  {
+   "e": "impressive scene",
+   "z": "难忘的场面"
+  },
+  {
+   "e": "impressive sermon",
+   "z": "感人的说教"
+  },
+  {
+   "e": "impressive speech",
+   "z": "感人的演说"
+  },
+  {
+   "e": "very impressive",
+   "z": "(故事)有声有色,(影片)很有感染力"
+  }
+ ],
+ "in accordance with": [],
+ "inaccurate": [],
+ "inactive": [
+  {
+   "e": "inactive insect",
+   "z": "不传病毒昆虫..."
+  },
+  {
+   "e": "inactive filler",
+   "z": "钝性填料"
+  },
+  {
+   "e": "inactive station",
+   "z": "不活动站,待用站..."
+  },
+  {
+   "e": "inactive population",
+   "z": "非职业人口"
+  },
+  {
+   "e": "inactive face",
+   "z": "停产工祖"
+  },
+  {
+   "e": "optically inactive",
+   "z": "不旋光的,非旋光的..."
+  },
+  {
+   "e": "inactive program",
+   "z": "待用程序,非现用程序..."
+  },
+  {
+   "e": "inactive gas",
+   "z": "不活泼气体,惰性气体..."
+  }
+ ],
+ "induce": [
+  {
+   "e": "induce a total sense of inferiority",
+   "z": "产生自卑"
+  },
+  {
+   "e": "induce automatically",
+   "z": "循循善诱"
+  },
+  {
+   "e": "induce cleverly",
+   "z": "聪明地劝导"
+  },
+  {
+   "e": "induce effectively",
+   "z": "有效地劝导"
+  },
+  {
+   "e": "induce immorally",
+   "z": "不道德地劝诱"
+  },
+  {
+   "e": "induce patiently",
+   "z": "耐心地劝导"
+  },
+  {
+   "e": "induce by overwork",
+   "z": "由工作过度而引起"
+  },
+  {
+   "e": "induce in sth",
+   "z": "使某物产生"
+  }
+ ],
+ "infest": [],
+ "inherit": [
+  {
+   "e": "inherit a fortune",
+   "z": "继承财产"
+  },
+  {
+   "e": "inherit one's father",
+   "z": "(子)承父业"
+  },
+  {
+   "e": "inherit sb's job",
+   "z": "接某人的班,接替某人的工作"
+  },
+  {
+   "e": "inherit legally",
+   "z": "合法继承"
+  },
+  {
+   "e": "inherit from",
+   "z": "从…继承…,从…得到…"
+  }
+ ],
+ "introverted": [
+  {
+   "e": "introvert",
+   "z": "个性内向者..."
+  }
+ ],
+ "look-in": [
+  {
+   "e": "look someone in the face",
+   "z": "问心无愧地正视某人..."
+  },
+  {
+   "e": "look someone in the eye",
+   "z": "直视某人"
+  },
+  {
+   "e": "look a gift horse in the mouth",
+   "z": "对礼物吹毛求疵..."
+  },
+  {
+   "e": "look for a needle in a bottle of hay",
+   "z": "大海捞针"
+  },
+  {
+   "e": "look sb in the eye",
+   "z": "正视, 打量(某人)..."
+  },
+  {
+   "e": "look in",
+   "z": "顺便看望"
+  },
+  {
+   "e": "look babies in someone's eyes",
+   "z": "脉脉含情地望着某人的..."
+  },
+  {
+   "e": "look for a needle in a haystack",
+   "z": "草堆中找针; 大海捞..."
+  }
+ ],
+ "lopsided": [
+  {
+   "e": "lopsided development",
+   "z": "比例失调"
+  },
+  {
+   "e": "lopsided tree",
+   "z": "偏冠树,偏斜树..."
+  },
+  {
+   "e": "lopsided score",
+   "z": "一边倒的比分..."
+  }
+ ],
+ "mainly": [
+  {
+   "e": "be mainly responsible for",
+   "z": "负主要责任"
+  }
+ ],
+ "malfunction": [
+  {
+   "e": "system malfunction",
+   "z": "系统的操作失误,系统..."
+  },
+  {
+   "e": "destructive malfunction",
+   "z": "破坏性故障"
+  },
+  {
+   "e": "malfunction interrupt",
+   "z": "错误中断,故障中断..."
+  },
+  {
+   "e": "acoustic malfunction",
+   "z": "声失效"
+  },
+  {
+   "e": "guidance malfunction",
+   "z": "制导设备失灵..."
+  },
+  {
+   "e": "malfunction analysis",
+   "z": "故障分析"
+  },
+  {
+   "e": "machine malfunction",
+   "z": "机器错误动作,机器出..."
+  },
+  {
+   "e": "malfunction finding",
+   "z": "故障探测"
+  }
+ ],
+ "manage to do": [],
+ "migrate": [
+  {
+   "e": "migrate between",
+   "z": "在…之间迁移"
+  },
+  {
+   "e": "migrate from the East",
+   "z": "来自东方"
+  },
+  {
+   "e": "migrate to the city",
+   "z": "移居城市"
+  }
+ ],
+ "motif": [
+  {
+   "e": "decorative motif",
+   "z": "装饰主题"
+  },
+  {
+   "e": "ornamental motif",
+   "z": "装饰肘"
+  },
+  {
+   "e": "tactical motif",
+   "z": "战术动机"
+  },
+  {
+   "e": "carved motif",
+   "z": "雕饰图式"
+  },
+  {
+   "e": "architectural motif",
+   "z": "建筑特色"
+  },
+  {
+   "e": "diamond motif",
+   "z": "菱形装饰母题..."
+  }
+ ],
+ "notoriety": [],
+ "odour": [
+  {
+   "e": "produce an odour",
+   "z": "产生某种气味"
+  },
+  {
+   "e": "send out odour",
+   "z": "散发气味"
+  },
+  {
+   "e": "sweet-scented odour",
+   "z": "芳香"
+  },
+  {
+   "e": "awful odour",
+   "z": "难闻的气味"
+  },
+  {
+   "e": "without odour",
+   "z": "无气味"
+  },
+  {
+   "e": "odour of…",
+   "z": "的气味"
+  }
+ ],
+ "out of the question": [],
+ "overtake": [
+  {
+   "e": "overtake the boat",
+   "z": "突然袭击了小船"
+  },
+  {
+   "e": "overtake sb's car",
+   "z": "超过某人的车"
+  },
+  {
+   "e": "overtake the city",
+   "z": "突然降临到这个城市"
+  },
+  {
+   "e": "overtake by",
+   "z": "遭到…的袭击"
+  },
+  {
+   "e": "overtake with",
+   "z": "被…吓垮"
+  }
+ ],
+ "paralyse": [
+  {
+   "e": "paralyse the enemy's fighting will",
+   "z": "瓦解敌军的斗志"
+  },
+  {
+   "e": "paralyse half one's face",
+   "z": "使某人半边脸麻痹"
+  },
+  {
+   "e": "paralyse left arm",
+   "z": "左臂麻木"
+  },
+  {
+   "e": "paralyse one's mind",
+   "z": "使某人的头脑发呆"
+  },
+  {
+   "e": "paralyse the train service",
+   "z": "使火车的运行处于瘫痪状态"
+  },
+  {
+   "e": "paralyse momentarily",
+   "z": "短暂瘫痪"
+  },
+  {
+   "e": "paralyse permanently",
+   "z": "终身瘫痪"
+  },
+  {
+   "e": "paralyse totally",
+   "z": "全部瘫痪"
+  }
+ ],
+ "persuade": [
+  {
+   "e": "persuade artfully",
+   "z": "巧妙地说服"
+  },
+  {
+   "e": "persuade easily",
+   "z": "容易被说服"
+  },
+  {
+   "e": "persuade eloquently",
+   "z": "有力地劝说"
+  },
+  {
+   "e": "persuade firmly",
+   "z": "坚定的说服"
+  },
+  {
+   "e": "persuade forcibly",
+   "z": "有说服力地劝说"
+  },
+  {
+   "e": "persuade fully",
+   "z": "完全说服"
+  },
+  {
+   "e": "persuade tactfully",
+   "z": "巧妙地说服"
+  },
+  {
+   "e": "persuade thoroughly",
+   "z": "彻底说服"
+  }
+ ],
+ "pessimistic": [
+  {
+   "e": "pessimistic estimate",
+   "z": "悲观估计"
+  }
+ ],
+ "plagiarise": [],
+ "plenty of": [
+  {
+   "e": "give someone plenty of rope and he'll hang himself",
+   "z": "放任某人使他自取灭亡..."
+  },
+  {
+   "e": "have plenty of guts",
+   "z": "很有胆量"
+  },
+  {
+   "e": "have plenty of briefs",
+   "z": "业务繁忙"
+  },
+  {
+   "e": "horse with plenty of bone",
+   "z": "骨架良好的马..."
+  },
+  {
+   "e": "a man with plenty of guts",
+   "z": "颇有胆量的人..."
+  },
+  {
+   "e": "horn of plenty",
+   "z": "丰饶之角(丰盛的象征..."
+  }
+ ],
+ "predict": [
+  {
+   "e": "predict a bad fortune",
+   "z": "预感要遭厄运"
+  },
+  {
+   "e": "predict a good harvest",
+   "z": "预言会有个好收成"
+  },
+  {
+   "e": "predict rain",
+   "z": "预告有雨"
+  },
+  {
+   "e": "predict boldly",
+   "z": "大胆地预言"
+  },
+  {
+   "e": "predict confidently",
+   "z": "很有信心地预言"
+  },
+  {
+   "e": "predict correctly",
+   "z": "正确地预言"
+  },
+  {
+   "e": "predict darkly",
+   "z": "秘密地预言"
+  },
+  {
+   "e": "predict dismally",
+   "z": "沮丧地预测"
+  }
+ ],
+ "prefer to": [
+  {
+   "e": "prefer someone's room to his company",
+   "z": "希望某人走开..."
+  }
+ ],
+ "prolong": [
+  {
+   "e": "prolong the period of validity",
+   "z": "延长有效期"
+  },
+  {
+   "e": "prolong life",
+   "z": "延年益寿"
+  }
+ ],
+ "prosper": [
+  {
+   "e": "prosper in one's suit",
+   "z": "求婚成功"
+  }
+ ],
+ "purify": [
+  {
+   "e": "purify air",
+   "z": "净化空气"
+  },
+  {
+   "e": "purify salt",
+   "z": "提纯盐"
+  },
+  {
+   "e": "purify spirit",
+   "z": "净化心灵"
+  },
+  {
+   "e": "purify water",
+   "z": "净化水"
+  },
+  {
+   "e": "purify completely",
+   "z": "彻底地净化"
+  },
+  {
+   "e": "purify specially",
+   "z": "特别净化"
+  },
+  {
+   "e": "purify of",
+   "z": "净化…"
+  }
+ ],
+ "rather than": [
+  {
+   "e": "by the string rather than the bow",
+   "z": "直接了当地"
+  },
+  {
+   "e": "rather…than otherwise",
+   "z": "不是别的"
+  },
+  {
+   "e": "I'd rather be right than be president.",
+   "z": "我宁可不当总统,也要..."
+  },
+  {
+   "e": "rather…than not",
+   "z": "不是别的"
+  },
+  {
+   "e": "would rather have someone's room than someone's company",
+   "z": "希望某人走开,不愿见..."
+  },
+  {
+   "e": "pudding rather than praise",
+   "z": "与其恭维不如实惠..."
+  }
+ ],
+ "recognize": [
+  {
+   "e": "recognize old friend",
+   "z": "认出老朋友"
+  },
+  {
+   "e": "recognize hardly",
+   "z": "简直认不出"
+  },
+  {
+   "e": "recognize scarcely",
+   "z": "几乎认不出"
+  },
+  {
+   "e": "recognize affectionately",
+   "z": "友好地承认"
+  },
+  {
+   "e": "recognize clearly〔distinctly〕",
+   "z": "清楚地认识"
+  },
+  {
+   "e": "recognize coldly",
+   "z": "冷淡地承认"
+  },
+  {
+   "e": "recognize deservedly",
+   "z": "应该承认"
+  },
+  {
+   "e": "recognize formally",
+   "z": "正式地承认"
+  }
+ ],
+ "refer to": [
+  {
+   "e": "refer to ... as",
+   "z": "把 ... 称为 ...."
+  },
+  {
+   "e": "refer back to",
+   "z": "重新提及"
+  },
+  {
+   "e": "refer to",
+   "z": "涉及"
+  },
+  {
+   "e": "refer to drawer",
+   "z": "请询问出票人,请与出..."
+  },
+  {
+   "e": "refer oneself to …",
+   "z": "依赖"
+  }
+ ],
+ "rely on": [],
+ "reproduce": [
+  {
+   "e": "reproduce one's kind",
+   "z": "繁殖,生殖"
+  },
+  {
+   "e": "reproduce lost limbs",
+   "z": "断肢再殖"
+  },
+  {
+   "e": "reproduce direct",
+   "z": "直接复印出来"
+  },
+  {
+   "e": "reproduce well",
+   "z": "放出来的声音很好"
+  },
+  {
+   "e": "reproduce accurately",
+   "z": "准确地翻印"
+  },
+  {
+   "e": "reproduce adequately",
+   "z": "充分地复制"
+  },
+  {
+   "e": "reproduce clearly",
+   "z": "印得很清晰"
+  },
+  {
+   "e": "reproduce mechanically",
+   "z": "机械地复制"
+  }
+ ],
+ "resemble": [
+  {
+   "e": "resemble a garden",
+   "z": "像一个花园"
+  },
+  {
+   "e": "resemble each other in shape",
+   "z": "形状相像"
+  },
+  {
+   "e": "resemble one's father",
+   "z": "像自己的父亲"
+  },
+  {
+   "e": "resemble closely",
+   "z": "极像"
+  },
+  {
+   "e": "resemble faintly〔strongly〕",
+   "z": "略〔酷〕似"
+  },
+  {
+   "e": "resemble in",
+   "z": "在…方面像…"
+  },
+  {
+   "e": "resemble in appearance",
+   "z": "外表相似"
+  }
+ ],
+ "retain": [
+  {
+   "e": "retain an appearance of youth",
+   "z": "看上去依旧年轻"
+  },
+  {
+   "e": "retain the characteristics of the working people",
+   "z": "保持劳动人民的本色"
+  },
+  {
+   "e": "retain one's interest in life",
+   "z": "保持着对人生的兴趣"
+  },
+  {
+   "e": "retain the memory of sb",
+   "z": "仍记得某人"
+  },
+  {
+   "e": "retain a memory of one's schooldays",
+   "z": "仍记得学生时代的情景"
+  },
+  {
+   "e": "always retain",
+   "z": "一直保持"
+  },
+  {
+   "e": "still retain",
+   "z": "仍旧保持"
+  },
+  {
+   "e": "retain basely",
+   "z": "基本上保留"
+  }
+ ],
+ "revive": [
+  {
+   "e": "revive athletically",
+   "z": "体育复兴"
+  },
+  {
+   "e": "revive religiously",
+   "z": "宗教复兴"
+  },
+  {
+   "e": "revive seasonally",
+   "z": "季节性地复活"
+  },
+  {
+   "e": "revive from a swoon",
+   "z": "从昏厥中苏醒过来"
+  },
+  {
+   "e": "revive with artificial respiration",
+   "z": "用人工呼吸使某人苏醒"
+  }
+ ],
+ "secrete": [],
+ "skepticism": [],
+ "soar": [
+  {
+   "e": "soar high",
+   "z": "高飞"
+  },
+  {
+   "e": "soar gracefully",
+   "z": "优美地翱翔"
+  },
+  {
+   "e": "soar lazily",
+   "z": "懒散地翱翔"
+  },
+  {
+   "e": "soar loftily",
+   "z": "高高地飞翔"
+  },
+  {
+   "e": "soar magnificently",
+   "z": "雄伟地屹立着"
+  },
+  {
+   "e": "soar serenely",
+   "z": "静静地屹立着"
+  },
+  {
+   "e": "soar up",
+   "z": "飞涨"
+  },
+  {
+   "e": "soar above",
+   "z": "在…上飞翔"
+  }
+ ],
+ "solely": [
+  {
+   "e": "simply and solely",
+   "z": "仅仅"
+  }
+ ],
+ "solicitor": [
+  {
+   "e": "Solicitor General",
+   "z": "副检察长"
+  },
+  {
+   "e": "solicitor-general",
+   "z": "副检察长"
+  },
+  {
+   "e": "ad-solicitor",
+   "z": "广告掮客..."
+  },
+  {
+   "e": "advertising solicitor",
+   "z": "广告兜揽员, 广告招..."
+  },
+  {
+   "e": "duty solicitor",
+   "z": "责任律师"
+  }
+ ],
+ "sophisticate": [],
+ "subdivide": [],
+ "subtle": [
+  {
+   "e": "subtle polluter",
+   "z": "难形容的污染物..."
+  },
+  {
+   "e": "subtle effect",
+   "z": "微细效应"
+  },
+  {
+   "e": "subtle trap",
+   "z": "隐秘圈闭"
+  }
+ ],
+ "succumb": [
+  {
+   "e": "succumb to",
+   "z": "屈服于"
+  }
+ ],
+ "sufficiency": [
+  {
+   "e": "self-sufficiency",
+   "z": "自给自足"
+  },
+  {
+   "e": "self-sufficient",
+   "z": "自给自足的"
+  },
+  {
+   "e": "a sufficiency of",
+   "z": "足够"
+  },
+  {
+   "e": "financial sufficiency",
+   "z": "财政充裕"
+  },
+  {
+   "e": "nutritional sufficiency",
+   "z": "营养充足(度)..."
+  }
+ ],
+ "supersede": [],
+ "thanks to": [
+  {
+   "e": "small thanks to",
+   "z": "并非由于"
+  },
+  {
+   "e": "no thanks to",
+   "z": "并非由于"
+  }
+ ],
+ "threaten": [
+  {
+   "e": "threaten country",
+   "z": "威胁着国家"
+  },
+  {
+   "e": "threaten crop",
+   "z": "危害庄稼"
+  },
+  {
+   "e": "threaten life",
+   "z": "威胁着生存"
+  },
+  {
+   "e": "threaten town",
+   "z": "威胁城镇"
+  },
+  {
+   "e": "threaten rain",
+   "z": "预示有雨"
+  },
+  {
+   "e": "threaten storm",
+   "z": "预示着风暴"
+  },
+  {
+   "e": "threaten bitterly",
+   "z": "极为失望地威胁"
+  },
+  {
+   "e": "threaten constantly",
+   "z": "不断地威胁"
+  }
+ ],
+ "throughout": [
+  {
+   "e": "throughout accounting",
+   "z": "一贯制会计"
+  },
+  {
+   "e": "throughout the day",
+   "z": "整天"
+  },
+  {
+   "e": "throughout the country",
+   "z": "全国"
+  },
+  {
+   "e": "hardened throughout",
+   "z": "完全淬硬的"
+  },
+  {
+   "e": "throughout the length and breadth",
+   "z": "四面八方"
+  },
+  {
+   "e": "throughout the length and breadth of",
+   "z": "四面八方"
+  }
+ ],
+ "transcend": [
+  {
+   "e": "transcend one's knowledge",
+   "z": "使某人无法理解"
+  },
+  {
+   "e": "transcend the limit",
+   "z": "超越极限〔范围〕"
+  },
+  {
+   "e": "transcend political differences",
+   "z": "超过了政治分歧"
+  },
+  {
+   "e": "transcend boundlessly〔infinitely〕",
+   "z": "无限超越"
+  },
+  {
+   "e": "transcend gloriously",
+   "z": "光荣地超越"
+  },
+  {
+   "e": "transcend markedly〔obviously〕",
+   "z": "明显地超过"
+  }
+ ],
+ "tremendous": [
+  {
+   "e": "restorative bolus with tremendous power",
+   "z": "回天再造丸"
+  }
+ ],
+ "underlie": [],
+ "unexpectedly": [
+  {
+   "e": "unexpected",
+   "z": "想不到的"
+  }
+ ],
+ "well-being": [
+  {
+   "e": "well being",
+   "z": "幸福"
+  }
+ ]
+}

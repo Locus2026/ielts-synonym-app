@@ -1,0 +1,4285 @@
+[
+ {
+  "id": "c1-001",
+  "word": "resemble",
+  "meaning": "像，与……相似",
+  "synonyms": [
+   "like",
+   "look like",
+   "be similar to"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 14
+ },
+ {
+  "id": "c1-002",
+  "word": "recognize",
+  "meaning": "认出，识别；承认；意识到",
+  "synonyms": [
+   "perceive",
+   "acknowledge",
+   "realize",
+   "appreciate",
+   "admit",
+   "identify",
+   "comprehend",
+   "understand",
+   "know"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 14
+ },
+ {
+  "id": "c1-003",
+  "word": "adjust",
+  "meaning": "调整，使适合",
+  "synonyms": [
+   "change",
+   "modify",
+   "shift",
+   "alter"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 14
+ },
+ {
+  "id": "c1-004",
+  "word": "approach",
+  "meaning": "n.方法",
+  "synonyms": [
+   "method",
+   "way"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 14
+ },
+ {
+  "id": "c1-005",
+  "word": "fundamental",
+  "meaning": "adj 基本的，基础的",
+  "synonyms": [
+   "rudimentary",
+   "preliminary",
+   "basic"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 14
+ },
+ {
+  "id": "c1-006",
+  "word": "rely on",
+  "meaning": "依靠，依赖",
+  "synonyms": [
+   "depend on"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 14
+ },
+ {
+  "id": "c1-007",
+  "word": "domestic",
+  "meaning": "adj.家庭的；国内的",
+  "synonyms": [
+   "home",
+   "local",
+   "national"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 14
+ },
+ {
+  "id": "c1-008",
+  "word": "measure",
+  "meaning": "v.测量；估量",
+  "synonyms": [
+   "calculate",
+   "assess",
+   "evaluate"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 14
+ },
+ {
+  "id": "c1-009",
+  "word": "trait",
+  "meaning": "n.特性，特征",
+  "synonyms": [
+   "characteristic",
+   "feature",
+   "property"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 15
+ },
+ {
+  "id": "c1-010",
+  "word": "coin",
+  "meaning": "v.创造",
+  "synonyms": [
+   "first used",
+   "invent"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 15
+ },
+ {
+  "id": "c1-011",
+  "word": "artificial",
+  "meaning": "adj.人造的，仿造的",
+  "synonyms": [
+   "synthetic",
+   "man-made"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 15
+ },
+ {
+  "id": "c1-012",
+  "word": "prompt",
+  "meaning": "v.促进，激起",
+  "synonyms": [
+   "initiate"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 15
+ },
+ {
+  "id": "c1-013",
+  "word": "exchange",
+  "meaning": "交换",
+  "synonyms": [
+   "share",
+   "apply A to B"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 15
+ },
+ {
+  "id": "c1-014",
+  "word": "underlie",
+  "meaning": "构成……的基础",
+  "synonyms": [
+   "based on",
+   "ground",
+   "root"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 15
+ },
+ {
+  "id": "c1-015",
+  "word": "ignore",
+  "meaning": "忽视，不顾",
+  "synonyms": [
+   "neglect",
+   "overlook",
+   "underestimate"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 15
+ },
+ {
+  "id": "c1-016",
+  "word": "fertiliser",
+  "meaning": "n.化肥，肥料",
+  "synonyms": [
+   "chemical",
+   "toxic",
+   "unnatural"
+  ],
+  "tier": 1,
+  "star": false,
+  "page": 15
+ },
+ {
+  "id": "c1-017",
+  "word": "that",
+  "meaning": "pron.那；那个",
+  "synonyms": [
+   "this",
+   "it",
+   "they",
+   "those",
+   "these",
+   "such"
+  ],
+  "tier": 1,
+  "star": true,
+  "page": 15
+ },
+ {
+  "id": "c1-018",
+  "word": "and",
+  "meaning": "conj.和，而且",
+  "synonyms": [
+   "or",
+   "as well as",
+   "both...and",
+   "not only...but also...",
+   "other than",
+   "in addition",
+   "besides",
+   "on the one hand...on the other hand...",
+   "neither...nor..."
+  ],
+  "tier": 1,
+  "star": true,
+  "page": 15
+ },
+ {
+  "id": "c1-019",
+  "word": "rather than",
+  "meaning": "而非，不是",
+  "synonyms": [
+   "but",
+   "yet",
+   "however",
+   "whereas",
+   "nonetheless",
+   "nevertheless",
+   "notwithstanding",
+   "although",
+   "though",
+   "instead"
+  ],
+  "tier": 1,
+  "star": true,
+  "page": 15
+ },
+ {
+  "id": "c1-020",
+  "word": "thanks to",
+  "meaning": "由于，幸亏",
+  "synonyms": [
+   "stem from",
+   "derive",
+   "owing to",
+   "due to",
+   "according to",
+   "because of",
+   "on account of",
+   "as a result of",
+   "leading to",
+   "because",
+   "since",
+   "for",
+   "in that",
+   "as",
+   "therefore",
+   "hence"
+  ],
+  "tier": 1,
+  "star": true,
+  "page": 15
+ },
+ {
+  "id": "c1-021",
+  "word": "diversity",
+  "meaning": "n.多样性，差异",
+  "synonyms": [
+   "variety",
+   "difference"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-022",
+  "word": "detect",
+  "meaning": "查明，发现",
+  "synonyms": [
+   "find",
+   "look for",
+   "seek",
+   "search"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-023",
+  "word": "isolate",
+  "meaning": "使隔离，使孤立",
+  "synonyms": [
+   "inaccessible"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-024",
+  "word": "avoid",
+  "meaning": "避免",
+  "synonyms": [
+   "escape",
+   "evitable"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-025",
+  "word": "budget",
+  "meaning": "n.预算",
+  "synonyms": [
+   "fund",
+   "financial"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-026",
+  "word": "adapt to",
+  "meaning": "使适应",
+  "synonyms": [
+   "fit",
+   "suit"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-027",
+  "word": "alternative",
+  "meaning": "adj. 供替代的，供选择的n.替代品",
+  "synonyms": [
+   "substitute"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-028",
+  "word": "compensate",
+  "meaning": "n.补偿，赔偿",
+  "synonyms": [
+   "make up",
+   "offset"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-029",
+  "word": "component",
+  "meaning": "n.成分，要素",
+  "synonyms": [
+   "proportion"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-030",
+  "word": "military",
+  "meaning": "adj.军事的",
+  "synonyms": [
+   "weapon",
+   "army"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-031",
+  "word": "criteria",
+  "meaning": "n.标准",
+  "synonyms": [
+   "standard"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-032",
+  "word": "curriculum",
+  "meaning": "n.课程",
+  "synonyms": [
+   "syllabus",
+   "course of study"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-033",
+  "word": "feasible",
+  "meaning": "adj.可行的",
+  "synonyms": [
+   "realistic",
+   "viable"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-034",
+  "word": "constrain",
+  "meaning": "v.束缚，限制",
+  "synonyms": [
+   "stop",
+   "control"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-035",
+  "word": "deficiency",
+  "meaning": "n.缺陷，缺点；缺乏",
+  "synonyms": [
+   "shortage",
+   "defect",
+   "weakness"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-036",
+  "word": "supplement",
+  "meaning": "v.补充",
+  "synonyms": [
+   "provision"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-037",
+  "word": "distinguish",
+  "meaning": "v.区别，辨别",
+  "synonyms": [
+   "separate",
+   "differentiate"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-038",
+  "word": "analyze",
+  "meaning": "分析，解释",
+  "synonyms": [
+   "examine",
+   "diagnose"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-039",
+  "word": "emphasize",
+  "meaning": "强调，着重",
+  "synonyms": [
+   "focus on",
+   "stress"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-040",
+  "word": "enormous",
+  "meaning": "adj.庞大的，巨大的",
+  "synonyms": [
+   "massive",
+   "large"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-041",
+  "word": "imitate",
+  "meaning": "模仿",
+  "synonyms": [
+   "mimic",
+   "copy"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-042",
+  "word": "impair",
+  "meaning": "v.削弱，减少",
+  "synonyms": [
+   "damage",
+   "diminish",
+   "decrease"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-043",
+  "word": "hinder",
+  "meaning": "阻碍",
+  "synonyms": [
+   "impede",
+   "prevent",
+   "deter",
+   "obstacle"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-044",
+  "word": "legitimate",
+  "meaning": "adj.合法的",
+  "synonyms": [
+   "legal"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-045",
+  "word": "limitation",
+  "meaning": "n.限制",
+  "synonyms": [
+   "restriction"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 16
+ },
+ {
+  "id": "c1-046",
+  "word": "convention",
+  "meaning": "n.传统手法；习俗",
+  "synonyms": [
+   "method",
+   "tradition"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-047",
+  "word": "demanding",
+  "meaning": "adj. 苛求的",
+  "synonyms": [
+   "troublesome"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-048",
+  "word": "determine",
+  "meaning": "决定",
+  "synonyms": [
+   "decide"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-049",
+  "word": "accelerate",
+  "meaning": "加速，促进；强调",
+  "synonyms": [
+   "speed up"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-050",
+  "word": "ancient",
+  "meaning": "adj.古代的；古老的",
+  "synonyms": [
+   "aged",
+   "old"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-051",
+  "word": "beneficial",
+  "meaning": "adj. 有益的",
+  "synonyms": [
+   "helpful",
+   "advantageous",
+   "wholesome"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-052",
+  "word": "chronic",
+  "meaning": "adj.慢性的；长期性的",
+  "synonyms": [
+   "lasting"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-053",
+  "word": "conscious",
+  "meaning": "adj.有意识的，神志清醒的",
+  "synonyms": [
+   "aware",
+   "knowing"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-054",
+  "word": "minimize",
+  "meaning": "最小化，使……减到最小",
+  "synonyms": [
+   "reduce",
+   "lessen"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-055",
+  "word": "immunity",
+  "meaning": "n. 免疫力",
+  "synonyms": [
+   "resistance"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-056",
+  "word": "imperative",
+  "meaning": "adj.必要的，紧急的",
+  "synonyms": [
+   "compelling",
+   "necessary",
+   "urgent"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-057",
+  "word": "secrete",
+  "meaning": "分泌",
+  "synonyms": [
+   "discharge",
+   "exude"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-058",
+  "word": "exaggerate",
+  "meaning": "夸大，夸张",
+  "synonyms": [
+   "overstate"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-059",
+  "word": "transmit",
+  "meaning": "传达，传输",
+  "synonyms": [
+   "pass",
+   "send",
+   "transfer"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-060",
+  "word": "extinct",
+  "meaning": "v.灭绝",
+  "synonyms": [
+   "die out",
+   "lost"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-061",
+  "word": "exclusive",
+  "meaning": "adj. 独有的；排外的；专一的",
+  "synonyms": [
+   "only"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-062",
+  "word": "guarantee",
+  "meaning": "v.保证，担保",
+  "synonyms": [
+   "assure"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-063",
+  "word": "inherit",
+  "meaning": "继承",
+  "synonyms": [
+   "receive"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-064",
+  "word": "witness",
+  "meaning": "n.见证，证据；目击者",
+  "synonyms": [
+   "view",
+   "see"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-065",
+  "word": "magnetic",
+  "meaning": "adj.有磁性的",
+  "synonyms": [
+   "attractive"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-066",
+  "word": "loss",
+  "meaning": "n.减少；亏损；失败；遗失",
+  "synonyms": [
+   "waste",
+   "gone"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-067",
+  "word": "option",
+  "meaning": "n.选择",
+  "synonyms": [
+   "choice"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-068",
+  "word": "prefer to",
+  "meaning": "更喜欢",
+  "synonyms": [
+   "would rather"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-069",
+  "word": "priority",
+  "meaning": "n. 优先权",
+  "synonyms": [
+   "preference",
+   "preferential"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-070",
+  "word": "primary",
+  "meaning": "adj.主要的",
+  "synonyms": [
+   "principal",
+   "main"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-071",
+  "word": "principle",
+  "meaning": "n.原理",
+  "synonyms": [
+   "rule"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-072",
+  "word": "potential",
+  "meaning": "n.潜能adj.潜在的",
+  "synonyms": [
+   "possibility"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 17
+ },
+ {
+  "id": "c1-073",
+  "word": "quantity",
+  "meaning": "n. 量，数量",
+  "synonyms": [
+   "number"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-074",
+  "word": "settle",
+  "meaning": "解决；定居，稳定",
+  "synonyms": [
+   "fix",
+   "figure out"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-075",
+  "word": "sophisticate",
+  "meaning": "使复杂",
+  "synonyms": [
+   "complicate"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-076",
+  "word": "specific",
+  "meaning": "adj.明确的；特殊的",
+  "synonyms": [
+   "detailed",
+   "particular"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-077",
+  "word": "survive",
+  "meaning": "存活，幸存",
+  "synonyms": [
+   "remain"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-078",
+  "word": "swift",
+  "meaning": "adj.迅速的，敏捷的，立刻的",
+  "synonyms": [
+   "quick",
+   "rapid"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-079",
+  "word": "unexpectedly",
+  "meaning": "adv出乎意料地",
+  "synonyms": [
+   "surprising"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-080",
+  "word": "surrounding",
+  "meaning": "n.环境",
+  "synonyms": [
+   "setting",
+   "environment"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-081",
+  "word": "attempt",
+  "meaning": "n. 试图，尝试",
+  "synonyms": [
+   "try",
+   "test"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-082",
+  "word": "expertise",
+  "meaning": "n.专门技术",
+  "synonyms": [
+   "knowledge",
+   "skill"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-083",
+  "word": "faculty",
+  "meaning": "n.能力，才能；全体教员",
+  "synonyms": [
+   "ability"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-084",
+  "word": "donate",
+  "meaning": "捐赠",
+  "synonyms": [
+   "contribute"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-085",
+  "word": "dynamics",
+  "meaning": "n.动力学",
+  "synonyms": [
+   "energy",
+   "force",
+   "move"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-086",
+  "word": "incentive",
+  "meaning": "n.刺激，鼓励；动机",
+  "synonyms": [
+   "motive",
+   "stimulus"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-087",
+  "word": "mortality",
+  "meaning": "n.死亡率",
+  "synonyms": [
+   "death"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-088",
+  "word": "peripheral",
+  "meaning": "adj.外围的，次要的",
+  "synonyms": [
+   "unimportant",
+   "minor"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-089",
+  "word": "vicinity",
+  "meaning": "n.邻近，附近",
+  "synonyms": [
+   "neighbourhood",
+   "nearby"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-090",
+  "word": "threaten",
+  "meaning": "v.威胁，危及",
+  "synonyms": [
+   "endanger",
+   "jeopardize",
+   "risk",
+   "hazard"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-091",
+  "word": "practice",
+  "meaning": "n.实行；练习",
+  "synonyms": [
+   "method",
+   "exercise"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-092",
+  "word": "bacteria",
+  "meaning": "n. 细菌",
+  "synonyms": [
+   "virus",
+   "germ",
+   "microbe"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-093",
+  "word": "be subject to",
+  "meaning": "受支配",
+  "synonyms": [
+   "face"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-094",
+  "word": "be liable to",
+  "meaning": "易于",
+  "synonyms": [
+   "potential"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-095",
+  "word": "innate",
+  "meaning": "adj.天生的；内在的，直觉的",
+  "synonyms": [
+   "built-in",
+   "inborn"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-096",
+  "word": "pattern",
+  "meaning": "n.模式",
+  "synonyms": [
+   "formation"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-097",
+  "word": "therapy",
+  "meaning": "n. 治疗,理疗",
+  "synonyms": [
+   "treatment"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-098",
+  "word": "original",
+  "meaning": "adj.原始的，最初的",
+  "synonyms": [
+   "initial",
+   "first"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-099",
+  "word": "confidential",
+  "meaning": "adj.机密的，秘密的",
+  "synonyms": [
+   "undisclosed",
+   "secret",
+   "hidden"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 18
+ },
+ {
+  "id": "c1-100",
+  "word": "cognitive",
+  "meaning": "adj.认知的",
+  "synonyms": [
+   "mental"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-101",
+  "word": "comply with",
+  "meaning": "照做，遵守",
+  "synonyms": [
+   "obey"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-102",
+  "word": "consult",
+  "meaning": "v.查阅；商量；请教，咨询",
+  "synonyms": [
+   "ask for advice"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-103",
+  "word": "superior",
+  "meaning": "adj.上级的；优秀的",
+  "synonyms": [
+   "higher",
+   "upper"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-104",
+  "word": "co-operation",
+  "meaning": "n.合作，协作",
+  "synonyms": [
+   "support",
+   "work together"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-105",
+  "word": "co-ordinate",
+  "meaning": "使协调",
+  "synonyms": [
+   "organize",
+   "harmonize"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-106",
+  "word": "differ",
+  "meaning": "使相异；使不同",
+  "synonyms": [
+   "vary"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-107",
+  "word": "cue",
+  "meaning": "n.线索",
+  "synonyms": [
+   "hint",
+   "clue"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-108",
+  "word": "signal",
+  "meaning": "n.信号",
+  "synonyms": [
+   "symbol",
+   "mark",
+   "sign"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-109",
+  "word": "abandon",
+  "meaning": "放弃；遗弃",
+  "synonyms": [
+   "quit",
+   "give up",
+   "forsake",
+   "derelict"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-110",
+  "word": "halt",
+  "meaning": "n.停止",
+  "synonyms": [
+   "stop",
+   "quit"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-111",
+  "word": "fragile",
+  "meaning": "adj. 脆弱的",
+  "synonyms": [
+   "vulnerable"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-112",
+  "word": "retain",
+  "meaning": "v.保持；记住",
+  "synonyms": [
+   "maintain"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-113",
+  "word": "vanish",
+  "meaning": "n./v消失；绝迹",
+  "synonyms": [
+   "disappear"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-114",
+  "word": "delivery",
+  "meaning": "n.递送",
+  "synonyms": [
+   "send"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-115",
+  "word": "erode",
+  "meaning": "侵蚀；损害",
+  "synonyms": [
+   "rust",
+   "damage"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-116",
+  "word": "induce",
+  "meaning": "v.引起；引诱",
+  "synonyms": [
+   "cause",
+   "lead to"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-117",
+  "word": "stable",
+  "meaning": "adj.稳定的",
+  "synonyms": [
+   "constant",
+   "unchanged"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-118",
+  "word": "integrate",
+  "meaning": "使……成整体",
+  "synonyms": [
+   "combine",
+   "whole"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-119",
+  "word": "equal",
+  "meaning": "adj平等的；相等的；胜任的",
+  "synonyms": [
+   "fair",
+   "even"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-120",
+  "word": "grant",
+  "meaning": "拨款；授予",
+  "synonyms": [
+   "offer"
+  ],
+  "tier": 2,
+  "star": false,
+  "page": 19
+ },
+ {
+  "id": "c1-121",
+  "word": "accumulate",
+  "meaning": "累积，积聚",
+  "synonyms": [
+   "gather"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-122",
+  "word": "addictive",
+  "meaning": "adj.上瘾的",
+  "synonyms": [
+   "habit"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-123",
+  "word": "adversity",
+  "meaning": "n.逆境；不幸",
+  "synonyms": [
+   "trouble"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-124",
+  "word": "aggression",
+  "meaning": "n.侵犯，侵害",
+  "synonyms": [
+   "attack"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-125",
+  "word": "agreeable",
+  "meaning": "adj.令人愉快的；适合的；和噶可亲的",
+  "synonyms": [
+   "pleasant"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-126",
+  "word": "aid",
+  "meaning": "n.援助，帮助",
+  "synonyms": [
+   "help"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-127",
+  "word": "allergic",
+  "meaning": "adj.过敏的；对……极讨厌的",
+  "synonyms": [
+   "irritate"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-128",
+  "word": "altitude",
+  "meaning": "n.高度；海拔",
+  "synonyms": [
+   "height"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-129",
+  "word": "application",
+  "meaning": "n. 应用",
+  "synonyms": [
+   "utilization"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-130",
+  "word": "approve",
+  "meaning": "v.批准",
+  "synonyms": [
+   "agree"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-131",
+  "word": "array",
+  "meaning": "n. 排列;大批",
+  "synonyms": [
+   "order"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-132",
+  "word": "assign",
+  "meaning": "分配；指派",
+  "synonyms": [
+   "allocate"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-133",
+  "word": "association",
+  "meaning": "n.协会，联盟；联系",
+  "synonyms": [
+   "union"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-134",
+  "word": "attitude",
+  "meaning": "n.看法，态度",
+  "synonyms": [
+   "opinion"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-135",
+  "word": "authority",
+  "meaning": "n.当局，权威",
+  "synonyms": [
+   "government"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-136",
+  "word": "be consistent with",
+  "meaning": "与致",
+  "synonyms": [
+   "compatible"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-137",
+  "word": "bear",
+  "meaning": "v.承担；忍受",
+  "synonyms": [
+   "tolerate"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-138",
+  "word": "blight",
+  "meaning": "v.损害；枯萎",
+  "synonyms": [
+   "destroy"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-139",
+  "word": "boundary",
+  "meaning": "n. 边界；底线",
+  "synonyms": [
+   "barrier"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-140",
+  "word": "bungle",
+  "meaning": "搞糟；拙劣地工作",
+  "synonyms": [
+   "mishandle"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-141",
+  "word": "burden",
+  "meaning": "n.负担",
+  "synonyms": [
+   "load"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-142",
+  "word": "calamity",
+  "meaning": "n.灾难",
+  "synonyms": [
+   "disaster"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-143",
+  "word": "capacity",
+  "meaning": "n. 容量",
+  "synonyms": [
+   "volume"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-144",
+  "word": "catastrophic",
+  "meaning": "adj.灾难的",
+  "synonyms": [
+   "disastrous"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-145",
+  "word": "cater",
+  "meaning": "v.迎合；满足需要",
+  "synonyms": [
+   "serve"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-146",
+  "word": "certify",
+  "meaning": "证明；保证",
+  "synonyms": [
+   "verify"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-147",
+  "word": "civic",
+  "meaning": "adj.市民的；市政的",
+  "synonyms": [
+   "municipal"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 20
+ },
+ {
+  "id": "c1-148",
+  "word": "comment",
+  "meaning": "n.评论；意见.评论",
+  "synonyms": [
+   "remark"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-149",
+  "word": "commitment",
+  "meaning": "n.承诺，许诺；义务；致力",
+  "synonyms": [
+   "engagement"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-150",
+  "word": "communal",
+  "meaning": "adj.公共的；公社的",
+  "synonyms": [
+   "public"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-151",
+  "word": "commute",
+  "meaning": "通勤；用……交换",
+  "synonyms": [
+   "travel"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-152",
+  "word": "compare",
+  "meaning": "与…相比较",
+  "synonyms": [
+   "contrast"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-153",
+  "word": "conceal",
+  "meaning": "隐藏；隐瞒",
+  "synonyms": [
+   "hide"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-154",
+  "word": "concentrate",
+  "meaning": "v.专心于；集中",
+  "synonyms": [
+   "focus"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-155",
+  "word": "concur",
+  "meaning": "v.同意",
+  "synonyms": [
+   "agree"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-156",
+  "word": "confer",
+  "meaning": "授予，给予",
+  "synonyms": [
+   "grant"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-157",
+  "word": "conflict",
+  "meaning": "n. 冲突，矛盾",
+  "synonyms": [
+   "unharmonious"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-158",
+  "word": "confuse",
+  "meaning": "使混乱，使迷惑",
+  "synonyms": [
+   "puzzle"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-159",
+  "word": "conservative",
+  "meaning": "adj.保守的",
+  "synonyms": [
+   "traditional"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-160",
+  "word": "considerable",
+  "meaning": "adj.相当大的，相当重要的",
+  "synonyms": [
+   "significant"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-161",
+  "word": "contingent",
+  "meaning": "adj.因情况而异的",
+  "synonyms": [
+   "uncertain"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-162",
+  "word": "controversial",
+  "meaning": "adj.有争论的",
+  "synonyms": [
+   "disputable"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-163",
+  "word": "correlation",
+  "meaning": "n.相关，关联",
+  "synonyms": [
+   "link"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-164",
+  "word": "courtship",
+  "meaning": "n.求爱（时期）",
+  "synonyms": [
+   "mate"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-165",
+  "word": "crash",
+  "meaning": "n.碰撞；崩溃；暴跌",
+  "synonyms": [
+   "collapse"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-166",
+  "word": "credibility",
+  "meaning": "n.可信性",
+  "synonyms": [
+   "reliance"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-167",
+  "word": "criminal",
+  "meaning": "n.罪犯，犯人",
+  "synonyms": [
+   "conviction"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-168",
+  "word": "crisis",
+  "meaning": "n.危机",
+  "synonyms": [
+   "risk"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-169",
+  "word": "criticism",
+  "meaning": "n. 批评",
+  "synonyms": [
+   "condemn"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-170",
+  "word": "curb",
+  "meaning": "限制，抑制",
+  "synonyms": [
+   "restrict"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-171",
+  "word": "damp",
+  "meaning": "adj.潮湿的",
+  "synonyms": [
+   "wet"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-172",
+  "word": "dazzle",
+  "meaning": "v.使目眩；使……眼花",
+  "synonyms": [
+   "flash"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-173",
+  "word": "deadline",
+  "meaning": "n.最后期限",
+  "synonyms": [
+   "limit"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-174",
+  "word": "delay",
+  "meaning": "n.延期，耽搁",
+  "synonyms": [
+   "postpone"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 21
+ },
+ {
+  "id": "c1-175",
+  "word": "democratic",
+  "meaning": "adj.民主的",
+  "synonyms": [
+   "republic"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-176",
+  "word": "demographic",
+  "meaning": "adj.人口统计学的；人口学的",
+  "synonyms": [
+   "population statistic"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-177",
+  "word": "dental",
+  "meaning": "adj. 牙科的，牙齿的",
+  "synonyms": [
+   "teeth"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-178",
+  "word": "depression",
+  "meaning": "n.抑郁，沮丧",
+  "synonyms": [
+   "frustration"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-179",
+  "word": "designate",
+  "meaning": "指定，指派；标出",
+  "synonyms": [
+   "appoint"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-180",
+  "word": "detain",
+  "meaning": "留住",
+  "synonyms": [
+   "hold"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-181",
+  "word": "devastate",
+  "meaning": "毁坏，毁灭",
+  "synonyms": [
+   "wreck"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-182",
+  "word": "disclose",
+  "meaning": "v.公开；揭露",
+  "synonyms": [
+   "expose"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-183",
+  "word": "disparate",
+  "meaning": "adj. 不同的",
+  "synonyms": [
+   "different"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-184",
+  "word": "display",
+  "meaning": "n. 显示",
+  "synonyms": [
+   "show"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-185",
+  "word": "disrupt",
+  "meaning": "v.破坏",
+  "synonyms": [
+   "destroy"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-186",
+  "word": "distract",
+  "meaning": "v.转移（注意力）；使分心",
+  "synonyms": [
+   "divert"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-187",
+  "word": "distribute",
+  "meaning": "分配，分发",
+  "synonyms": [
+   "spread"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-188",
+  "word": "documentation",
+  "meaning": "n.证明文件；文献记录",
+  "synonyms": [
+   "record"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-189",
+  "word": "domain",
+  "meaning": "n.领域",
+  "synonyms": [
+   "field"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-190",
+  "word": "dominant",
+  "meaning": "adj.占优势的，占支配地位的",
+  "synonyms": [
+   "overbearing"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-191",
+  "word": "dramatic",
+  "meaning": "adj.戏剧化的；激动人心的;引人注意的",
+  "synonyms": [
+   "striking"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-192",
+  "word": "drought",
+  "meaning": "n.干旱",
+  "synonyms": [
+   "dry"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-193",
+  "word": "durable",
+  "meaning": "adj.持久的",
+  "synonyms": [
+   "lasting"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-194",
+  "word": "eco-friendly",
+  "meaning": "adj.生态友好的，环保的",
+  "synonyms": [
+   "environmentally-friendly"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-195",
+  "word": "elaborate",
+  "meaning": "详细阐述，详细叙述",
+  "synonyms": [
+   "illustrate"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-196",
+  "word": "elderly",
+  "meaning": "adj.高龄的",
+  "synonyms": [
+   "aged"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-197",
+  "word": "eliminate",
+  "meaning": "消除；排除",
+  "synonyms": [
+   "dispose"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-198",
+  "word": "elusive",
+  "meaning": "adj.难懂的，难捉摸的；行踪隐秘的",
+  "synonyms": [
+   "hard"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-199",
+  "word": "encyclopaedia",
+  "meaning": "n.百科全书",
+  "synonyms": [
+   "entire range of knowledge"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-200",
+  "word": "entrepreneur",
+  "meaning": "n.企业家",
+  "synonyms": [
+   "boss"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 22
+ },
+ {
+  "id": "c1-201",
+  "word": "equator",
+  "meaning": "n.赤道",
+  "synonyms": [
+   "geography"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-202",
+  "word": "erratically",
+  "meaning": "adv不定地，无规律地",
+  "synonyms": [
+   "unpredictably"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-203",
+  "word": "established",
+  "meaning": "adj.确定的；已制定的，已建立的",
+  "synonyms": [
+   "built"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-204",
+  "word": "estate",
+  "meaning": "n.房地产",
+  "synonyms": [
+   "property"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-205",
+  "word": "ethical",
+  "meaning": "adj.道德的",
+  "synonyms": [
+   "moral"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-206",
+  "word": "eventually",
+  "meaning": "adv最后，终于",
+  "synonyms": [
+   "finally"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-207",
+  "word": "evidence",
+  "meaning": "n.迹象；证据",
+  "synonyms": [
+   "proof"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-208",
+  "word": "evolve",
+  "meaning": "进化，发展；逐渐形成",
+  "synonyms": [
+   "develop"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-209",
+  "word": "exceptional",
+  "meaning": "adj.异常的；特别出色的",
+  "synonyms": [
+   "extreme",
+   "utmost"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-210",
+  "word": "exhausted",
+  "meaning": "adj.疲惫的，耗尽的",
+  "synonyms": [
+   "fatigue"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-211",
+  "word": "experiment",
+  "meaning": "n.实验，试验",
+  "synonyms": [
+   "test"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-212",
+  "word": "explicit",
+  "meaning": "adj.明确的",
+  "synonyms": [
+   "clear"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-213",
+  "word": "exploit",
+  "meaning": "开发，利用",
+  "synonyms": [
+   "use"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-214",
+  "word": "extend",
+  "meaning": "扩展，延伸，推广",
+  "synonyms": [
+   "expand"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-215",
+  "word": "extract",
+  "meaning": "n. 摘录；提取",
+  "synonyms": [
+   "quotation"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-216",
+  "word": "famine",
+  "meaning": "n.饥荒",
+  "synonyms": [
+   "hunger"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-217",
+  "word": "finite",
+  "meaning": "adj.有限的",
+  "synonyms": [
+   "limited"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-218",
+  "word": "fitness",
+  "meaning": "n.健康",
+  "synonyms": [
+   "health"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-219",
+  "word": "foe",
+  "meaning": "n.敌人，危害物",
+  "synonyms": [
+   "enemy"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-220",
+  "word": "format",
+  "meaning": "n.格式",
+  "synonyms": [
+   "structure"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-221",
+  "word": "fragment",
+  "meaning": "n. 碎片",
+  "synonyms": [
+   "piece"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-222",
+  "word": "freeze",
+  "meaning": "n.冰冻，冻结",
+  "synonyms": [
+   "chill"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-223",
+  "word": "fulfil",
+  "meaning": "满足，实现",
+  "synonyms": [
+   "execute"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-224",
+  "word": "gene",
+  "meaning": "n.基因",
+  "synonyms": [
+   "factor"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-225",
+  "word": "gifted",
+  "meaning": "adj.有天赋的，有才华的",
+  "synonyms": [
+   "talented"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-226",
+  "word": "graphic",
+  "meaning": "adj.形象的；图解的",
+  "synonyms": [
+   "picture"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 23
+ },
+ {
+  "id": "c1-227",
+  "word": "habitat",
+  "meaning": "n.栖息地，住处",
+  "synonyms": [
+   "residence"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-228",
+  "word": "harbour",
+  "meaning": "怀有n.海港",
+  "synonyms": [
+   "hold"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-229",
+  "word": "hardship",
+  "meaning": "n. 困苦；苦难",
+  "synonyms": [
+   "difficult"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-230",
+  "word": "harsh",
+  "meaning": "adj.艰难的；严酷的",
+  "synonyms": [
+   "rough"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-231",
+  "word": "hypothesis",
+  "meaning": "n.假设",
+  "synonyms": [
+   "assumption"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-232",
+  "word": "impact",
+  "meaning": "n.影响，作用",
+  "synonyms": [
+   "influence"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-233",
+  "word": "impressive",
+  "meaning": "adj.感人的；给人深刻印象的",
+  "synonyms": [
+   "touching"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-234",
+  "word": "in accordance with",
+  "meaning": "依照；与……一致",
+  "synonyms": [
+   "conform"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-235",
+  "word": "inaccurate",
+  "meaning": "adj.错误的",
+  "synonyms": [
+   "incorrect"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-236",
+  "word": "inactive",
+  "meaning": "adj.不活跃的，不活动的",
+  "synonyms": [
+   "passive"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-237",
+  "word": "inappropriate",
+  "meaning": "adj.不适当的",
+  "synonyms": [
+   "hard"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-238",
+  "word": "indulge",
+  "meaning": "沉溺(于)",
+  "synonyms": [
+   "spoil"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-239",
+  "word": "infest",
+  "meaning": "侵害；寄生于",
+  "synonyms": [
+   "plague"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-240",
+  "word": "installment",
+  "meaning": "n.安装；分期付款",
+  "synonyms": [
+   "payment on its completion"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-241",
+  "word": "intelligence",
+  "meaning": "n.智力",
+  "synonyms": [
+   "mind"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-242",
+  "word": "intense",
+  "meaning": "adj.强烈的；紧张的；热情的",
+  "synonyms": [
+   "strong"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-243",
+  "word": "interaction",
+  "meaning": "n.相互作用，交流互动",
+  "synonyms": [
+   "social activities"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-244",
+  "word": "interference",
+  "meaning": "n.干涉",
+  "synonyms": [
+   "interdependence"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-245",
+  "word": "interior",
+  "meaning": "n.内部adj.内部的",
+  "synonyms": [
+   "inner"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-246",
+  "word": "interrupt",
+  "meaning": "v. 中断",
+  "synonyms": [
+   "stop"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-247",
+  "word": "introverted",
+  "meaning": "adj. 内向的，含蓄的",
+  "synonyms": [
+   "shyness"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-248",
+  "word": "involve",
+  "meaning": "v.包含，牵涉",
+  "synonyms": [
+   "associate"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-249",
+  "word": "keen",
+  "meaning": "adj.热切的；急迫的，强烈的",
+  "synonyms": [
+   "strong"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-250",
+  "word": "label",
+  "meaning": "v.打上标签",
+  "synonyms": [
+   "display"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-251",
+  "word": "lack",
+  "meaning": "缺乏；不足",
+  "synonyms": [
+   "shortage"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-252",
+  "word": "landscape",
+  "meaning": "n.风景",
+  "synonyms": [
+   "scene"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-253",
+  "word": "likelihood",
+  "meaning": "n.可能性",
+  "synonyms": [
+   "chance"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 24
+ },
+ {
+  "id": "c1-254",
+  "word": "limb",
+  "meaning": "n.肢；腿；臂；翼",
+  "synonyms": [
+   "arm or leg"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-255",
+  "word": "linguistic",
+  "meaning": "adj.语言（学）的",
+  "synonyms": [
+   "language"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-256",
+  "word": "log",
+  "meaning": "v.记录n.原木",
+  "synonyms": [
+   "record"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-257",
+  "word": "look-in",
+  "meaning": "n.成功的机会",
+  "synonyms": [
+   "opportunity",
+   "chance"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-258",
+  "word": "lopsided",
+  "meaning": "adj.不平衡的",
+  "synonyms": [
+   "uneven"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-259",
+  "word": "mainly",
+  "meaning": "adv主要地，大体上",
+  "synonyms": [
+   "primarily"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-260",
+  "word": "malfunction",
+  "meaning": "发生故障；不起作用",
+  "synonyms": [
+   "breakdown"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-261",
+  "word": "mammal",
+  "meaning": "n.哺乳动物",
+  "synonyms": [
+   "creature"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-262",
+  "word": "manage to do",
+  "meaning": "设法完成某事",
+  "synonyms": [
+   "success"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-263",
+  "word": "manifest",
+  "meaning": "出现；表明adj. 明显的",
+  "synonyms": [
+   "obvious"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-264",
+  "word": "manufacture",
+  "meaning": "n.生产",
+  "synonyms": [
+   "produce"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-265",
+  "word": "marine",
+  "meaning": "adj.海产的；航海的，海运的",
+  "synonyms": [
+   "sea"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-266",
+  "word": "mate",
+  "meaning": "n.配偶",
+  "synonyms": [
+   "spouse"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-267",
+  "word": "mechanism",
+  "meaning": "n.机制，原理",
+  "synonyms": [
+   "method"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-268",
+  "word": "mental",
+  "meaning": "adj.精神的，心理的",
+  "synonyms": [
+   "intelligent"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-269",
+  "word": "mercury",
+  "meaning": "n.汞，水银",
+  "synonyms": [
+   "liquid metal"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-270",
+  "word": "meteorological",
+  "meaning": "adj.气象学的",
+  "synonyms": [
+   "weather"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-271",
+  "word": "migrate",
+  "meaning": "转移，迁移",
+  "synonyms": [
+   "move"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-272",
+  "word": "moisture",
+  "meaning": "n.水分，湿度",
+  "synonyms": [
+   "humidity"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-273",
+  "word": "monitor",
+  "meaning": "监控",
+  "synonyms": [
+   "surveillance"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-274",
+  "word": "motif",
+  "meaning": "n.主题；图形",
+  "synonyms": [
+   "theme"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-275",
+  "word": "mould",
+  "meaning": "模压，塑造；塑造成",
+  "synonyms": [
+   "form"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-276",
+  "word": "native",
+  "meaning": "adj.本国的；土著的；天然的；天赋的",
+  "synonyms": [
+   "original"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-277",
+  "word": "nocturnal",
+  "meaning": "adj.夜间的，夜间发生的",
+  "synonyms": [
+   "night"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-278",
+  "word": "norm",
+  "meaning": "n.规范",
+  "synonyms": [
+   "regulation"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-279",
+  "word": "notoriety",
+  "meaning": "n.名声",
+  "synonyms": [
+   "famous"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 25
+ },
+ {
+  "id": "c1-280",
+  "word": "objective",
+  "meaning": "n.目标，目的adj.客观的",
+  "synonyms": [
+   "goal"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-281",
+  "word": "obligation",
+  "meaning": "n.义务",
+  "synonyms": [
+   "responsibility"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-282",
+  "word": "obscure",
+  "meaning": "掩盖，使模糊不清",
+  "synonyms": [
+   "hide"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-283",
+  "word": "obtain",
+  "meaning": "v.获得",
+  "synonyms": [
+   "get"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-284",
+  "word": "odd",
+  "meaning": "adj.古怪的",
+  "synonyms": [
+   "strange"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-285",
+  "word": "odour",
+  "meaning": "n.气味；臭味",
+  "synonyms": [
+   "smell"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-286",
+  "word": "offensive",
+  "meaning": "adj冒犯的，无礼的",
+  "synonyms": [
+   "hostile"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-287",
+  "word": "official",
+  "meaning": "n.官员adji. 官方的",
+  "synonyms": [
+   "authority"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-288",
+  "word": "optimum",
+  "meaning": "n.最佳效果adj.最适宜的",
+  "synonyms": [
+   "best"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-289",
+  "word": "ordinary",
+  "meaning": "adj普通的；平凡的；平常的",
+  "synonyms": [
+   "common"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-290",
+  "word": "organ",
+  "meaning": "n.器官；机构",
+  "synonyms": [
+   "a part of a body"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-291",
+  "word": "out of the question",
+  "meaning": "不可能的",
+  "synonyms": [
+   "impossible"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-292",
+  "word": "overcome",
+  "meaning": "v.克服",
+  "synonyms": [
+   "defeat"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-293",
+  "word": "overtake",
+  "meaning": "超过；赶上",
+  "synonyms": [
+   "surpass"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-294",
+  "word": "paralyse",
+  "meaning": "使麻痹；使瘫痪",
+  "synonyms": [
+   "cannot move"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-295",
+  "word": "paramount",
+  "meaning": "adj.最重要的，主要的",
+  "synonyms": [
+   "principal"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-296",
+  "word": "participate",
+  "meaning": "参加",
+  "synonyms": [
+   "join"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-297",
+  "word": "patient",
+  "meaning": "adj. 有耐性的，能容忍的n. 病人；患者",
+  "synonyms": [
+   "repetitive"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-298",
+  "word": "peak",
+  "meaning": "n.最高峰，顶点v.使……达到顶峰",
+  "synonyms": [
+   "top"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-299",
+  "word": "permit",
+  "meaning": "n.许可证，执照许可",
+  "synonyms": [
+   "allow"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-300",
+  "word": "persuade",
+  "meaning": "v.说服，劝说",
+  "synonyms": [
+   "influence"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-301",
+  "word": "pessimistic",
+  "meaning": "adj. 悲观的",
+  "synonyms": [
+   "negative"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-302",
+  "word": "phase",
+  "meaning": "n.阶段",
+  "synonyms": [
+   "process"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-303",
+  "word": "physical",
+  "meaning": "adj.身体上的；物质的",
+  "synonyms": [
+   "body"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 26
+ },
+ {
+  "id": "c1-304",
+  "word": "plagiarise",
+  "meaning": "抄袭",
+  "synonyms": [
+   "copy"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-305",
+  "word": "plenty of",
+  "meaning": "大量的",
+  "synonyms": [
+   "many"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-306",
+  "word": "plot",
+  "meaning": "密谋",
+  "synonyms": [
+   "plan"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-307",
+  "word": "pose",
+  "meaning": "提出；造成，形成",
+  "synonyms": [
+   "cause"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-308",
+  "word": "portable",
+  "meaning": "adj.便携的",
+  "synonyms": [
+   "conveyable"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-309",
+  "word": "poverty",
+  "meaning": "n. 贫穷",
+  "synonyms": [
+   "poor"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-310",
+  "word": "praise",
+  "meaning": "n.赞扬",
+  "synonyms": [
+   "commend"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-311",
+  "word": "predict",
+  "meaning": "预测，预知",
+  "synonyms": [
+   "expect"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-312",
+  "word": "pressing",
+  "meaning": "adj.迫切的",
+  "synonyms": [
+   "urgent"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-313",
+  "word": "private",
+  "meaning": "adj.私人的；私有的；私下的",
+  "synonyms": [
+   "personal"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-314",
+  "word": "prohibit",
+  "meaning": "禁止",
+  "synonyms": [
+   "not allowed"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-315",
+  "word": "prolong",
+  "meaning": "拉长，延长",
+  "synonyms": [
+   "extend"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-316",
+  "word": "promote",
+  "meaning": "促进，推销",
+  "synonyms": [
+   "improve"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-317",
+  "word": "prosper",
+  "meaning": "使成功，使繁荣",
+  "synonyms": [
+   "success"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-318",
+  "word": "purify",
+  "meaning": "净化",
+  "synonyms": [
+   "clean"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-319",
+  "word": "qualify",
+  "meaning": "取得资格",
+  "synonyms": [
+   "fulfil"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-320",
+  "word": "radical",
+  "meaning": "adj.彻底的，根本的",
+  "synonyms": [
+   "utmost"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-321",
+  "word": "range",
+  "meaning": "n.范围；幅度",
+  "synonyms": [
+   "scope"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-322",
+  "word": "rare",
+  "meaning": "adj.稀有的",
+  "synonyms": [
+   "unusual"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-323",
+  "word": "rate",
+  "meaning": "n.等级v.评估",
+  "synonyms": [
+   "rank",
+   "measure"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-324",
+  "word": "react",
+  "meaning": "v. 反应",
+  "synonyms": [
+   "respond"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-325",
+  "word": "recreation",
+  "meaning": "n.娱乐，消遣",
+  "synonyms": [
+   "entertainment"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-326",
+  "word": "reduction",
+  "meaning": "n.下降，减少",
+  "synonyms": [
+   "decrease"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-327",
+  "word": "refer to",
+  "meaning": "指(的是)；涉及，提及",
+  "synonyms": [
+   "talk about"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-328",
+  "word": "rehearsal",
+  "meaning": "n.排演；预演；练习",
+  "synonyms": [
+   "preparation"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-329",
+  "word": "reject",
+  "meaning": "拒绝，排斥；丢弃",
+  "synonyms": [
+   "exclude"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-330",
+  "word": "relevant",
+  "meaning": "adj.相关的",
+  "synonyms": [
+   "relative"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 27
+ },
+ {
+  "id": "c1-331",
+  "word": "religious",
+  "meaning": "adj.宗教的；虔诚的",
+  "synonyms": [
+   "sacred"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-332",
+  "word": "reluctant",
+  "meaning": "adj.不情愿的",
+  "synonyms": [
+   "unwilling"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-333",
+  "word": "reproduce",
+  "meaning": "v.繁殖",
+  "synonyms": [
+   "breed"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-334",
+  "word": "responsible",
+  "meaning": "adj.负责的，可靠的；有责任的",
+  "synonyms": [
+   "liable"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-335",
+  "word": "revision",
+  "meaning": "n.修正",
+  "synonyms": [
+   "editing"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-336",
+  "word": "revive",
+  "meaning": "使复苏，恢复",
+  "synonyms": [
+   "renaissance"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-337",
+  "word": "ruin",
+  "meaning": "毁灭",
+  "synonyms": [
+   "destroy"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-338",
+  "word": "scenic",
+  "meaning": "adj.风景优美的",
+  "synonyms": [
+   "beautiful"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-339",
+  "word": "shade",
+  "meaning": "n.阴凉处；阴影",
+  "synonyms": [
+   "shelter"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-340",
+  "word": "skepticism",
+  "meaning": "n.怀疑",
+  "synonyms": [
+   "doubt"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-341",
+  "word": "soar",
+  "meaning": "激增",
+  "synonyms": [
+   "increase"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-342",
+  "word": "solely",
+  "meaning": "adv.唯一地",
+  "synonyms": [
+   "alone"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-343",
+  "word": "solicitor",
+  "meaning": "n.律师",
+  "synonyms": [
+   "lawyer"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-344",
+  "word": "steer",
+  "meaning": "v.控制，引导",
+  "synonyms": [
+   "manage"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-345",
+  "word": "stimulate",
+  "meaning": "刺激，激励",
+  "synonyms": [
+   "motivate"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-346",
+  "word": "stride",
+  "meaning": "n.进展",
+  "synonyms": [
+   "progress"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-347",
+  "word": "succumb",
+  "meaning": "v. 屈服",
+  "synonyms": [
+   "yield"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-348",
+  "word": "subdivide",
+  "meaning": "v.把细分",
+  "synonyms": [
+   "break down"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-349",
+  "word": "subtle",
+  "meaning": "adj.微妙的",
+  "synonyms": [
+   "delicate"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-350",
+  "word": "substance",
+  "meaning": "n.物质；实质",
+  "synonyms": [
+   "matter"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-351",
+  "word": "sufficiency",
+  "meaning": "n.足量，充足",
+  "synonyms": [
+   "enough"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-352",
+  "word": "supersede",
+  "meaning": "取代，代替",
+  "synonyms": [
+   "replace"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-353",
+  "word": "suppress",
+  "meaning": "抑制；隐瞒",
+  "synonyms": [
+   "hold"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-354",
+  "word": "supremacy",
+  "meaning": "n.至高无上，最高地位",
+  "synonyms": [
+   "priority"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-355",
+  "word": "suspicious",
+  "meaning": "adj.可疑的",
+  "synonyms": [
+   "odd"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-356",
+  "word": "sustainable",
+  "meaning": "adj.可持续的",
+  "synonyms": [
+   "long-term"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-357",
+  "word": "symptom",
+  "meaning": "n. 症状,征兆",
+  "synonyms": [
+   "sign"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 28
+ },
+ {
+  "id": "c1-358",
+  "word": "tension",
+  "meaning": "n.紧张，不安",
+  "synonyms": [
+   "upset"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-359",
+  "word": "term",
+  "meaning": "n. 术语",
+  "synonyms": [
+   "word"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-360",
+  "word": "throughout",
+  "meaning": "adv自始至终；到处；全部prep.贯穿，遍及",
+  "synonyms": [
+   "anywhere"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-361",
+  "word": "toll",
+  "meaning": "n.通行费征收",
+  "synonyms": [
+   "charge"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-362",
+  "word": "trace",
+  "meaning": "n.追溯；痕迹",
+  "synonyms": [
+   "track"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-363",
+  "word": "transcend",
+  "meaning": "胜过，超越",
+  "synonyms": [
+   "excel"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-364",
+  "word": "transit",
+  "meaning": "n.运输；运送穿过，经过",
+  "synonyms": [
+   "send"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-365",
+  "word": "tremendous",
+  "meaning": "adj.巨大的，惊人的",
+  "synonyms": [
+   "vast"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-366",
+  "word": "trigger",
+  "meaning": "v.触发，引发，引起",
+  "synonyms": [
+   "begin"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-367",
+  "word": "tropical",
+  "meaning": "adj.热带的",
+  "synonyms": [
+   "hot"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-368",
+  "word": "unbiased",
+  "meaning": "adj.公正的，无偏见的",
+  "synonyms": [
+   "fair"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-369",
+  "word": "uniform",
+  "meaning": "adj. 统一的；一致的",
+  "synonyms": [
+   "consistent"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-370",
+  "word": "valuable",
+  "meaning": "adj.宝贵的，有价值的",
+  "synonyms": [
+   "benefit"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-371",
+  "word": "versatile",
+  "meaning": "adj.多功能的",
+  "synonyms": [
+   "all-around"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-372",
+  "word": "view",
+  "meaning": "v. 看",
+  "synonyms": [
+   "overlook"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-373",
+  "word": "violent",
+  "meaning": "adj.暴力的；猛烈的",
+  "synonyms": [
+   "fierce"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-374",
+  "word": "visible",
+  "meaning": "adj.明显的，看得见的",
+  "synonyms": [
+   "see"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-375",
+  "word": "visual",
+  "meaning": "adj.视觉的",
+  "synonyms": [
+   "image"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ },
+ {
+  "id": "c1-376",
+  "word": "well-being",
+  "meaning": "n.健康，康乐",
+  "synonyms": [
+   "health"
+  ],
+  "tier": 3,
+  "star": false,
+  "page": 29
+ }
+]

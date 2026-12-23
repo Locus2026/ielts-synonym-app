@@ -1,0 +1,25 @@
+# 缓存目录
+data/dict_cache/
+data/dict25_cache/
+data/dict25_cache_v2/
+data/dict25_cache_v3/
+data/ex_cache/
+data/syn_cache/
+data/ocr/
+data/raw/
+
+# 备份与中间产物
+data/*.bak.json
+data/ch6_pairs.json
+data/ch25_diag.json
+data/*_multi_raw.tsv
+bak_v1/
+
+# 日志与截图
+logs/
+
+# 临时文件
+tmp_crops/
+tmp_err.py
+__pycache__/
+*.pyc
