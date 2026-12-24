@@ -20,24 +20,66 @@
 
   // 同义词词典补充（音标/释义/同近义词/短语），供点击同义词跳转后使用
   var EXTRAS = DATA.extras || {};
+  // 文本归一化：连字（ﬁ/ﬂ 等）、弯引号、大小写与多余空白
+  var LIG_MAP = { '\uFB00': 'ff', '\uFB01': 'fi', '\uFB02': 'fl', '\uFB03': 'ffi', '\uFB04': 'ffl', '\uFB05': 'st', '\uFB06': 'st' };
+  function normWord(s) {
+    return String(s == null ? '' : s).replace(/[\uFB00-\uFB06]/g, function (c) { return LIG_MAP[c] || c; })
+      .replace(/[\u2018\u2019]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase();
+  }
+  // 生词本按原形查词：给出常见屈折变化（复数/过去式/进行时/副词等）的原形候选
+  function lemmaCandidates(k) {
+    var out = [];
+    if (!k || k.indexOf(' ') >= 0 || k.length < 3) return out;
+    function add(x) { if (x && x.length >= 2 && x !== k && out.indexOf(x) < 0) out.push(x); }
+    if (/ies$/.test(k)) add(k.slice(0, -3) + 'y');
+    if (/es$/.test(k)) add(k.slice(0, -2));
+    if (/s$/.test(k) && !/ss$/.test(k)) add(k.slice(0, -1));
+    if (/ied$/.test(k)) add(k.slice(0, -3) + 'y');
+    if (/ed$/.test(k)) {
+      add(k.slice(0, -2));
+      add(k.slice(0, -1));
+      if (/(.)\1ed$/.test(k)) add(k.slice(0, -3));
+    }
+    if (/ing$/.test(k)) {
+      var b = k.slice(0, -3);
+      add(b);
+      if (!/e$/.test(b) && !/y$/.test(b)) add(b + 'e');
+      if (/(.)\1ing$/.test(k)) add(k.slice(0, -4));
+    }
+    if (/ily$/.test(k)) add(k.slice(0, -3) + 'y');
+    if (/ly$/.test(k)) add(k.slice(0, -2));
+    if (/ier$/.test(k)) add(k.slice(0, -3) + 'y');
+    if (/iest$/.test(k)) add(k.slice(0, -4) + 'y');
+    return out;
+  }
   var WBYNAME = {};
-  WORDS.forEach(function (w) { WBYNAME[w.w.toLowerCase()] = w; });
+  WORDS.forEach(function (w) { WBYNAME[normWord(w.w)] = w; });
   var XMAP = {};
+  var RVWMAP = {}; // 生词本里词库未收录的词：用生词本记录本身生成词卡
+  function ensureXWord(lk) {
+    var id = 'x:' + lk;
+    if (!XMAP[id]) {
+      var e = EXTRAS[lk];
+      if (!e) return null;
+      XMAP[id] = { id: id, w: e.w || lk, ipa: e.ipa || '', m: e.m || '', s: [], ph: e.ph || [], syn: e.syn || [], ex: e.ex || [], t: 0, star: 0, virtual: 1 };
+    }
+    return XMAP[id];
+  }
+  function rvWordOf(x) {
+    var id = 'rv:' + x.id;
+    if (!RVWMAP[id]) {
+      RVWMAP[id] = { id: id, w: x.word || '', ipa: x.ipa || '', m: x.note || '', s: [], ph: [], syn: [], ex: [], t: 0, star: 0, virtual: 1, rvSrc: x };
+    }
+    return RVWMAP[id];
+  }
   function mkSynTarget(name) {
-    var lk = String(name || '').trim().toLowerCase();
+    var lk = normWord(name);
     if (!lk) return null;
     if (WBYNAME[lk]) return { id: WBYNAME[lk].id };
-    var e = EXTRAS[lk];
-    if (e) {
-      var id = 'x:' + lk;
-      if (!XMAP[id]) {
-        XMAP[id] = { id: id, w: e.w || String(name).trim(), ipa: e.ipa || '', m: e.m || '', s: [], ph: e.ph || [], syn: e.syn || [], ex: e.ex || [], t: 0, star: 0, virtual: 1 };
-      }
-      return { id: id };
-    }
+    if (EXTRAS[lk] && ensureXWord(lk)) return { id: 'x:' + lk };
     return null;
   }
-  function wOf(id) { return WMAP[id] || XMAP[id] || null; }
+  function wOf(id) { return WMAP[id] || XMAP[id] || RVWMAP[id] || null; }
 
   var LS = 'ielts_syn_v1';
   var modalSenseIdx = 0;
@@ -1246,14 +1288,35 @@
   });
 
   // ---------- 单词详情弹窗 ----------
-  function openWordModal(id, si) {
-    var w = WMAP[id], it = DB.items[id];
+  var modalHist = [];
+  function openWordModal(id, si, keepHist) {
+    var w = wOf(id);
+    if (!w) return;
+    if (!keepHist) modalHist = [];
+    var it = DB.items[id];
     modalSenseIdx = (typeof si === 'number') ? si : 0;
-    var h = '<button class="x" id="mClose">✕</button>' +
-      '<div class="hw">' + esc(w.w) + '</div>' +
+    var isV = !!w.virtual, rv = w.rvSrc || null;
+    var h = '<button class="x" id="mClose">✕</button>';
+    if (modalHist.length) {
+      var pw = wOf(modalHist[modalHist.length - 1].id);
+      h += '<div class="jumpbar"><button class="btn plain sm" id="mBack">← 返回 ' + esc(pw ? pw.w : '上一词') + '</button></div>';
+    }
+    h += '<div class="hw">' + esc(w.w) + '</div>' +
       '<div class="hsub">' + (w.ipa ? '/' + esc(w.ipa) + '/' : '') + ' <button class="spk" id="mSpk" style="padding:3px 10px;font-size:12px">▶ 听发音</button></div>' +
-      '<div style="margin-top:8px">' + wordBadge(w) + (w.star ? ' <span class="badge star">★ 结构考点</span>' : '') + ' <span class="badge s">原书第 ' + w.pg + ' 页</span></div>';
-    if (w.senses && w.senses.length > 1 && w.exS) {
+      '<div style="margin-top:8px">' +
+      (rv ? '<span class="badge syn">生词本词条</span>'
+        : isV ? '<span class="badge syn">词典补充</span>'
+        : wordBadge(w) + (w.star ? ' <span class="badge star">★ 结构考点</span>' : '') + ' <span class="badge s">原书第 ' + w.pg + ' 页</span>') +
+      '</div>';
+    if (rv) {
+      h += '<div class="sec-t">生词本释义</div><div style="font-size:16px;font-weight:600">' + esc(w.m || '（未填写释义）') + '</div>';
+      if (rv.ctx) h += '<div class="sec-t">原文语境</div><div class="rv-ctxbox">' + esc(rv.ctx) + '</div>';
+      if (rv.srcTitle || rv.srcUrl) {
+        h += '<div class="sec-t">来源文章</div><div class="small muted">' +
+          (rv.srcUrl ? '<a href="' + esc(rv.srcUrl) + '" target="_blank" rel="noopener" style="color:var(--accent-ink)">' + esc(rv.srcTitle || rv.srcUrl) + '</a>' : esc(rv.srcTitle)) + '</div>';
+      }
+      h += '<div class="rv-note">该词暂未收录于 538 词库与词典补充，以上释义与语境来自生词本记录。</div>';
+    } else if (w.senses && w.senses.length > 1 && w.exS) {
       if (typeof modalSenseIdx !== 'number' || modalSenseIdx < 0 || modalSenseIdx >= w.senses.length) modalSenseIdx = 0;
       var chips2 = '';
       w.senses.forEach(function (g, i) { chips2 += '<button class="senseChip' + (i === modalSenseIdx ? ' on' : '') + '" data-si="' + i + '">' + esc(g) + '</button>'; });
@@ -1269,29 +1332,66 @@
       h += '<div class="sec-t">释义</div><div style="font-size:16px;font-weight:600">' + esc(w.m) + '</div>' +
         (w.ex && w.ex.length ? exHTML(w.ex, 2) : '');
     }
-    h += '<div class="sec-t">' + (wordCh(w) === 1 ? '同义替换（原书）' : '同近义词（有道词典，非原书）') + '</div><div class="synwrap" style="display:flex;flex-wrap:wrap;gap:6px">' +
-      ((w.s && w.s.length) ? w.s.map(function (x) { return '<span style="background:#f3effd;border-radius:10px;padding:6px 11px;font-size:14px;color:var(--accent-ink);font-weight:500">' + esc(x) + '</span>'; }).join('') : '<span class="muted small">词典未收录同近义词</span>') + '</div>';
-    if (w.ph && w.ph.length) {
-      h += '<div class="sec-t">常用短语（有道词典补充，非原书）</div>';
-      w.ph.slice(0, 10).forEach(function (p) { var q = phPair(p); h += '<div style="padding:6px 0;border-bottom:1px dashed #efecf7;font-size:13.5px"><b>' + esc(q[0]) + '</b>' + (q[1] ? ' <span class="muted">' + esc(q[1]) + '</span>' : '') + '</div>'; });
-    } else {
-      h += '<div class="sec-t">常用短语</div><div class="muted small">词典未收录该词的常用短语。</div>';
+    if (!rv) {
+      var synList = isV ? (w.syn || []) : (w.s || []);
+      var synTitle = isV ? '词典同近义词' : (wordCh(w) === 1 ? '同义替换（原书）' : '同近义词（有道词典，非原书）');
+      h += '<div class="sec-t">' + synTitle + '</div>';
+      if (synList.length) {
+        var nClick = 0;
+        h += '<div class="synwrap modal-syn">' + synList.map(function (x) {
+          var t = mkSynTarget(x);
+          if (t) { nClick++; return '<span class="s" data-mword="' + esc(t.id) + '" title="点开背这个词" role="button" tabindex="0">' + esc(x) + '</span>'; }
+          return '<span class="sd" data-msyn-miss="1" title="词库暂未收录该词">' + esc(x) + '</span>';
+        }).join('') + '</div>';
+        h += '<div class="synhint" style="text-align:left">' + (nClick ? '点紫底的词可切换词卡；浅色词为词库暂未收录' : '这些词词库暂未收录释义') + '</div>';
+      } else {
+        h += '<span class="muted small">词典未收录同近义词</span>';
+      }
+      if (w.ph && w.ph.length) {
+        h += '<div class="sec-t">常用短语（有道词典补充，非原书）</div>';
+        w.ph.slice(0, 10).forEach(function (p) { var q = phPair(p); h += '<div style="padding:6px 0;border-bottom:1px dashed #efecf7;font-size:13.5px"><b>' + esc(q[0]) + '</b>' + (q[1] ? ' <span class="muted">' + esc(q[1]) + '</span>' : '') + '</div>'; });
+      } else {
+        h += '<div class="sec-t">常用短语</div><div class="muted small">词典未收录该词的常用短语。</div>';
+      }
     }
-    h += '<div class="divider"></div><div class="row"><span class="muted small grow">' + (it && it.reps ? '已学 · 复习步 ' + it.st + ' · 下次 ' + it.due : '尚未学习') + '</span>' +
-      '<button class="btn sm ' + (it && it.st >= 3 ? 'ghost' : '') + '" id="mMaster">' + (it && it.st >= 3 ? '取消掌握' : '标为已掌握') + '</button></div>';
+    if (!isV) {
+      h += '<div class="divider"></div><div class="row"><span class="muted small grow">' + (it && it.reps ? '已学 · 复习步 ' + it.st + ' · 下次 ' + it.due : '尚未学习') + '</span>' +
+        '<button class="btn sm ' + (it && it.st >= 3 ? 'ghost' : '') + '" id="mMaster">' + (it && it.st >= 3 ? '取消掌握' : '标为已掌握') + '</button></div>';
+    }
     $('#modalBox').innerHTML = h;
     $('#modal').classList.add('on');
     $('#mClose').addEventListener('click', closeModal);
+    var mb = $('#mBack');
+    if (mb) mb.addEventListener('click', function () {
+      var prev = modalHist.pop();
+      if (prev) openWordModal(prev.id, prev.si, true);
+    });
     $('#mSpk').addEventListener('click', function () { speak(w.w); });
     bindExSpeak($('#modalBox'));
     $$('#modalBox .senseChip').forEach(function (b) {
-      b.addEventListener('click', function () { openWordModal(id, +b.getAttribute('data-si')); });
+      b.addEventListener('click', function () { openWordModal(id, +b.getAttribute('data-si'), true); });
     });
-    $('#mMaster').addEventListener('click', function () {
+    $$('#modalBox .modal-syn .s').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var t = el.getAttribute('data-mword');
+        if (!t) return;
+        modalHist.push({ id: id, si: modalSenseIdx });
+        openWordModal(t, 0, true);
+      });
+    });
+    $$('#modalBox .modal-syn .sd').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.stopPropagation();
+        toast('「' + el.textContent + '」词典暂未收录释义，暂无词卡');
+      });
+    });
+    var mst = $('#mMaster');
+    if (mst) mst.addEventListener('click', function () {
       var cur = DB.items[id];
       if (cur && cur.st >= 3) { cur.st = 1; cur.due = today(); }
       else { var x = ensureItem(id); x.reps = Math.max(x.reps, 1); x.st = 3; x.due = addDays(today(), 7); x.last = x.last || today(); }
-      save(); openWordModal(id, modalSenseIdx); if (curTab === 'words') renderWords(); if (curTab === 'home') renderHome();
+      save(); openWordModal(id, modalSenseIdx, true); if (curTab === 'words') renderWords(); if (curTab === 'home') renderHome();
     });
   }
   function openPairModal(id) {
@@ -1304,7 +1404,7 @@
     $('#modal').classList.add('on');
     $('#mClose').addEventListener('click', closeModal);
   }
-  function closeModal() { $('#modal').classList.remove('on'); }
+  function closeModal() { $('#modal').classList.remove('on'); modalHist = []; }
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') { if ($('#modal').classList.contains('on')) closeModal(); else if ($('#overlay').classList.contains('on')) closeSheet(); }
     if (e.key === ' ' && SESS && !SESS.revealed && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); var fc = $('#fc'); if (fc) fc.click(); }
@@ -1417,14 +1517,25 @@
   // =====================================================================
   var RV_COLORS = { yellow: '#ffe066', green: '#a9f0b4', blue: '#a5dbff', pink: '#ffc4de', orange: '#ffcb8f' };
   var rvQuery = '';
-  var rvWidMap = null;
+  var rvKeyMap = null;
 
-  function rvWid(word) {
-    if (!rvWidMap) {
-      rvWidMap = {};
-      WORDS.forEach(function (w) { rvWidMap[String(w.w).toLowerCase()] = w.id; });
+  // 生词本词条解析：先按词库/词典补充精确匹配，再按原形（屈折变化）匹配
+  function rvLookup(word) {
+    var k = normWord(word);
+    if (!k) return null;
+    if (!rvKeyMap) {
+      rvKeyMap = { lib: {}, extra: {} };
+      WORDS.forEach(function (w) { rvKeyMap.lib[normWord(w.w)] = w.id; });
+      Object.keys(EXTRAS).forEach(function (e) { var ek = normWord(e); rvKeyMap.extra[ek] = 'x:' + ek; });
     }
-    return rvWidMap[String(word || '').toLowerCase()] || null;
+    if (rvKeyMap.lib[k]) return { id: rvKeyMap.lib[k], kind: 'lib' };
+    if (rvKeyMap.extra[k]) { ensureXWord(k); return { id: rvKeyMap.extra[k], kind: 'extra' }; }
+    var cs = lemmaCandidates(k);
+    for (var i = 0; i < cs.length; i++) {
+      if (rvKeyMap.lib[cs[i]]) return { id: rvKeyMap.lib[cs[i]], kind: 'lemma', lemma: cs[i] };
+      if (rvKeyMap.extra[cs[i]]) { ensureXWord(cs[i]); return { id: rvKeyMap.extra[cs[i]], kind: 'lemma', lemma: cs[i] }; }
+    }
+    return null;
   }
   function rvFmtTime(ts) {
     var d = new Date(ts || Date.now());
@@ -1542,13 +1653,17 @@
         '<div class="rv-meta">' + esc(host) + ' · ' + rvFmtTime(latest) + ' 收词 · ' + g.items.length + ' 词</div></div>';
       g.items.sort(function (a, b) { return (b.addedAt || 0) - (a.addedAt || 0); });
       g.items.forEach(function (x) {
-        var wid = rvWid(x.word);
+        var rk = rvLookup(x.word), cardId, tag;
+        if (rk && rk.kind === 'lib') { cardId = rk.id; tag = '<span class="rv-tag">词库收录</span>'; }
+        else if (rk && rk.kind === 'extra') { cardId = rk.id; tag = '<span class="rv-tag">词典补充</span>'; }
+        else if (rk && rk.kind === 'lemma') { cardId = rk.id; tag = '<span class="rv-tag">原形 ' + esc(rk.lemma) + '</span>'; }
+        else { cardId = 'rv:' + x.id; rvWordOf(x); tag = '<span class="rv-tag rv-tag-raw">生词本释义</span>'; }
         html += '<div class="rv-item">' +
           '<i class="rv-dot" style="background:' + (RV_COLORS[x.color] || RV_COLORS.yellow) + '"></i>' +
           '<div class="rv-main">' +
-          '<div class="rv-w">' + (wid ? '<span class="rv-link" data-word="' + esc(wid) + '">' + esc(x.word) + '</span>' : esc(x.word)) +
+          '<div class="rv-w">' + '<span class="rv-link" data-word="' + esc(cardId) + '" title="点开查看词卡">' + esc(x.word) + '</span>' +
           (x.ipa ? '<span class="rv-ipa">/' + esc(x.ipa) + '/</span>' : '') +
-          (wid ? '<span class="rv-tag">词库收录</span>' : '') + '</div>' +
+          tag + '</div>' +
           '<div class="rv-m">' + esc(x.note || '—') + '</div>' +
           (x.ctx ? '<div class="rv-ctx" title="' + esc(x.ctx) + '">…' + esc(x.ctx) + '…</div>' : '') +
           '</div>' +
